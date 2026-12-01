@@ -1,0 +1,10 @@
+apps/src/features
+apps/src/hooks
+apps/src/ipc
+apps/src/stores
+apps/src/types
+apps/src-tauri/capabilities
+apps/src-tauri/icons
+apps/src-tauri/src/commands
+apps/src-tauri/src/services
+.github/workflows

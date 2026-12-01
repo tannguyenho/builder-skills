@@ -1,0 +1,27 @@
+# CLAUDE.md
+
+{{APP_NAME}}: {{APP_SUMMARY}}. Nền tảng: {{STACK}}. Design dựng trên Subframe. Tài liệu và trao đổi bằng tiếng Việt.
+File này giữ rule chung cho cả dự án. Mỗi folder có `CLAUDE.md` riêng, chỉ nói về folder đó: đọc nó trước khi đọc hoặc sửa file trong folder.
+
+## Bản đồ folder
+
+| Folder | Chứa gì | Đọc `CLAUDE.md` của folder khi |
+|---|---|---|
+| [`context/`](context/CLAUDE.md) | Mô tả dự án và bảng thuật ngữ | Cần hiểu sản phẩm, suy nghĩ, brainstorm hoặc trao đổi về dự án; gọi tên một khái niệm domain |
+| [`design/`](design/CLAUDE.md) | Định hướng hình ảnh, design token, rule dựng component và page | Đề xuất màu hoặc token; tạo, sửa, review component hay page |
+| [`apps/`](apps/CLAUDE.md) | Source code của app và tài liệu kỹ thuật | Viết, sửa, review code |
+| [`docs/`](docs/CLAUDE.md) | Tài liệu và quyết định của cả dự án | Tra hoặc ghi một quyết định; dùng issue tracker, label triage |
+| [`planning/`](planning/CLAUDE.md) | Kế hoạch và milestone của cả dự án | Lập hoặc cập nhật kế hoạch; cần biết đang ở milestone nào |
+| [`scripts/`](scripts/CLAUDE.md) | Script chạy chung cho cả dự án | Thêm, sửa, chạy script |
+| [`source/`](source/CLAUDE.md) | Tài liệu tham khảo sưu tầm từ bên ngoài | Tra tài liệu tham khảo; lưu tài liệu vừa tìm được |
+
+File ở gốc repo:
+
+- `CHANGELOG.md`: milestone chính của dự án. Thêm một mục khi có commit lớn.
+- `README.md`: được viết chỉ cho người đọc, agent không đọc file này.
+
+## Giữ cấu trúc
+
+- Rule áp dụng cho cả dự án thì ghi vào file này. Rule chỉ thuộc một folder thì ghi vào `CLAUDE.md` của folder đó.
+- Tạo folder mới ở gốc thì tạo `CLAUDE.md` cho nó và thêm một dòng vào Bản đồ folder. Folder bắt đầu bằng dấu chấm (`.claude/`, `.github/`, `.scratch/`) do công cụ quản lý, nằm ngoài rule này.
+- Thêm, đổi tên, xoá file tài liệu trong một folder thì sửa `CLAUDE.md` của folder đó trong cùng lượt.

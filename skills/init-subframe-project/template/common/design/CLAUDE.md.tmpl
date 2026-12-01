@@ -1,0 +1,34 @@
+# design/
+
+Định hướng hình ảnh, design token và rule dựng component, page của {{APP_NAME}}. Design dựng trên Subframe.
+
+| File | Chứa gì | Đọc khi |
+|---|---|---|
+| `VISUAL-DIRECTION.md` | Bản mới nhất đã chốt về định hướng hình ảnh và lý do đằng sau: tone & voice, inspiration, reference, shape, pattern | Đề xuất bộ màu, bộ token hoặc một quyết định hình ảnh |
+| `DESIGN-TOKEN.md` | Toàn bộ design token của dự án, chia theo cụm và ba tầng primitive → brand → semantic, mỗi token ghi alias | Cần chọn một token; thêm, sửa, xoá token |
+| `.rules/DESIGN-TOKEN-RULE.md` | Kiến trúc ba tầng token, cách đặt tên, quy trình khi cần một màu. Chỉ giữ rule; danh sách token nằm ở `DESIGN-TOKEN.md` | Trước khi thêm hoặc đổi token; tô màu cho một phần tử |
+| `.rules/DESIGN-GUIDELINE.md` | Dùng gì ở đâu: màu, trạng thái tương tác, chữ, icon, bo góc, bố cục, chuyển động, giọng văn | Dựng hoặc review giao diện |
+| `.rules/MAIN-COMPONENT-RULE.md` | Bốn tầng component, bên trong component, đặt tên, việc đi kèm | Tạo, sửa, đổi tên, chuyển folder, xoá, review một component |
+| `.rules/SNOWFLAKE-RULE.md` | Rule riêng của `_SF_`: một enum chốt cấu hình, thêm / bỏ trường hợp | Tạo hoặc sửa một `_SF_` |
+| `.rules/TEMPLATE-RULE.md` | Dựng page từ một template `_TP_` và các `_SF_`; sắp page trên canvas | Dựng, sửa, review một page |
+| `.rules/CONNECT-CODE-RULE.md` | Đồng bộ component từ Subframe về code, giữ bảng trạng thái đồng bộ | Chạy đồng bộ; tạo, đổi tên, xoá component |
+
+## Tầng component
+
+`_EL_` Element → `_MC_` Main Component → `_SF_` Snowflake → `_TP_` Template → Page. Tầng bên phải dựng từ tầng bên trái. Rule của từng tầng: `.rules/MAIN-COMPONENT-RULE.md`. Bản đồ mọi component (nằm ở tầng nào, dựng từ gì, ai dùng): `apps/docs/COMPONENT-MAP.md`.
+
+## Ghi vào VISUAL-DIRECTION.md
+
+File này chỉ chứa nội dung user đã chốt. Trước khi ghi: tóm tắt lại định hướng cho user, đợi user xác nhận, rồi mới ghi. Đề xuất đang bàn dở thì giữ trong cuộc trao đổi.
+
+## Ghi vào DESIGN-TOKEN.md
+
+Thêm, sửa token theo quy trình ở `.rules/DESIGN-TOKEN-RULE.md`. Mỗi token nằm đúng tầng và đúng cụm của nó, kèm alias trỏ xuống token tầng dưới.
+
+## Rule trong repo là bản chính
+
+Rule ở `.rules/` là bản chính. Tài liệu trên Subframe (project Subframe {{SUBFRAME_PROJECT}}, gồm doc **Agent Rule** được ghim) là bản đồng bộ theo repo.
+
+- Thêm hoặc sửa một rule: sửa file trong `.rules/` trước, rồi cập nhật doc tương ứng trên Subframe trong cùng lượt.
+- Repo và Subframe nói khác nhau: làm theo repo, rồi sửa doc trên Subframe cho khớp.
+- Lượt làm việc không kết nối được Subframe: báo user những doc trên Subframe còn chờ đồng bộ.

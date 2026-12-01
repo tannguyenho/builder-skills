@@ -1,0 +1,6 @@
+apps/src/features
+apps/src/hooks
+apps/src/api
+apps/src/stores
+apps/src/types
+.github/workflows

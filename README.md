@@ -14,6 +14,7 @@ Bộ skill đi theo vòng đời một sản phẩm: **chuẩn bị** môi trư�
 | --- | --- | --- |
 | [`setup-agent`](skills/setup-agent/SKILL.md) | Cấu hình repo cho các skill doc/coding: chọn issue tracker (GitHub, GitLab hay file local), bộ label triage, bố cục tài liệu domain. Ghi khối `## Agent skills` vào `CLAUDE.md`/`AGENTS.md`. **Chạy một lần trước** khi dùng `to-spec`, `to-tickets`, `triage`, `wayfinder`, `implement-spec`, `code-review` | 🙋 tay |
 | [`init-figma-design`](skills/init-figma-design/SKILL.md) | Dựng kiến trúc Figma cho app mới (Team → Folder → File) và ghi link vào `ARCHITECTURE.md` | 🤖 tự động |
+| [`init-subframe-project`](skills/init-subframe-project/SKILL.md) | Dựng khung repo cho dự án design trên Subframe: folder `context/ design/ apps/ docs/ planning/ scripts/ source/` kèm `CLAUDE.md` từng folder, rule bốn tầng component `_EL_/_MC_/_SF_/_TP_`, design token, khung `apps/` theo stack (Tauri, Web React hoặc chưa chốt), rồi chạy `setup-agent` | 🙋 tay |
 
 ### 🚀 Start product — khởi động sản phẩm
 
@@ -66,6 +67,7 @@ Bộ skill đi theo vòng đời một sản phẩm: **chuẩn bị** môi trư�
 ### Luồng sử dụng
 
 ```
+⚙️  init-subframe-project  (dựng khung repo, gọi luôn setup-agent)
 ⚙️  setup-agent  (một lần cho mỗi repo)        init-figma-design  (một lần cho mỗi app)
         │                                               │
 🚀  product-design ─ product-competitors              🎨  ds- / snowflake- / handoff-page-manager
