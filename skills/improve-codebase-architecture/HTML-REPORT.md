@@ -15,7 +15,7 @@ Mọi chữ hiển thị cho người đọc trong báo cáo (tiêu đề, nhãn
     <script src="https://cdn.tailwindcss.com"></script>
     <script type="module">
       import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-      mermaid.initialize({ startOnLoad: true, theme: "neutral", securityLevel: "loose" });
+      mermaid.initialize({ startOnLoad: true, theme: "neutral" });
     </script>
     <style>
       /* lớp tuỳ biến nhỏ cho những thứ Tailwind không xử lý gọn:

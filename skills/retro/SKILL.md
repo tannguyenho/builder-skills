@@ -16,7 +16,7 @@ User đã yêu cầu một buổi **retrospective** (nhìn lại). Bạn đang �
 
 ## Các bước
 
-1. Gọi Skill tool với `writing-for-agents` để lấy hướng dẫn văn phong.
+1. Gọi Skill tool với `writing-for-agents` để lấy hướng dẫn viết các file điều hướng agent (steering files).
 
 2. Đọc nguồn gốc (primary source) của phiên mà user chỉ định. Việc này có thể nghĩa là tìm trong các log phiên trên máy này. Nếu user không chỉ định phiên nào, mặc định là phiên hiện tại.
 

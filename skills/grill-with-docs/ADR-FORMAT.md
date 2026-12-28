@@ -18,9 +18,12 @@ Vậy thôi. Một ADR có thể chỉ là một đoạn văn. Giá trị nằm 
 
 Chỉ thêm các mục này khi chúng thực sự có giá trị. Đa số ADR không cần.
 
-- Frontmatter **Status** (`proposed | accepted | deprecated | superseded by ADR-NNNN`): hữu ích khi các quyết định được xem xét lại
 - **Các phương án đã cân nhắc** (**Considered Options**): chỉ khi những phương án bị loại đáng để nhớ
 - **Hệ quả** (**Consequences**): chỉ khi cần nêu ra những tác động dây chuyền không hiển nhiên
+
+## Khi quyết định thay đổi
+
+Code nói ứng dụng làm _gì_, và vẫn là nguồn sự thật cho điều đó. ADR bổ sung _vì sao_. Khi code đã đi khác một ADR, hãy viết một ADR mới cho quyết định mới, ghi cách làm cũ vào mục Các phương án đã cân nhắc của nó ("chúng tôi đã làm thế này, rồi bỏ, vì..."), và xoá ADR cũ. Git vẫn giữ nó. Đồng thời xoá mọi ADR không đạt tiêu chí ở mục [Khi nào nên đề xuất ADR](#khi-nào-nên-đề-xuất-adr) bên dưới.
 
 ## Đánh số
 

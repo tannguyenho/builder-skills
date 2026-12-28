@@ -24,6 +24,7 @@ Khi chính hình dạng của interface đó còn đang được bàn (module s�
 
 - **Dính vào cài đặt (Implementation-coupled)**: mock các collaborator nội bộ, test method private, hoặc kiểm chứng qua đường vòng (query database thay vì dùng interface). Dấu hiệu: test vỡ khi bạn refactor dù hành vi không đổi.
 - **Lặp lại chính nó (Tautological)**: assertion tính lại giá trị mong đợi theo đúng cách code tính (`expect(add(a, b)).toBe(a + b)`, một snapshot tự tay suy ra theo cùng cách, một hằng số được assert bằng chính nó), nên test pass theo cấu trúc và không bao giờ có thể bất đồng với code. Giá trị mong đợi phải đến từ một nguồn sự thật độc lập: một literal đã biết là đúng, một ví dụ tính tay, hoặc spec.
+- **Mock lệch thực tế (Mock drift)**: mock ở ranh giới trả về, ném lỗi hoặc ghi ra thứ mà dependency thật không bao giờ làm, nên test pass trên một hành vi không tồn tại. Hành vi của mock cũng phải lấy từ một nguồn sự thật độc lập: một response đã ghi lại, tài liệu hoặc type của dependency, một contract test.
 - **Cắt lát ngang (Horizontal slicing)**: viết hết test trước, rồi mới viết hết phần cài đặt. Test viết hàng loạt kiểm chứng hành vi _tưởng tượng_: bạn test _hình dạng_ của mọi thứ thay vì hành vi mà người dùng thấy, các test trở nên trơ trước thay đổi thật, và bạn cam kết cấu trúc test trước khi hiểu phần cài đặt. Thay vào đó hãy làm theo **lát dọc** (**vertical slices**): một test → một phần cài đặt → lặp lại, mỗi test là một **viên đạn vạch đường** (**tracer bullet**) phản hồi theo những gì chu kỳ trước dạy bạn.
 
 ## Quy tắc của vòng lặp

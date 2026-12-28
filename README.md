@@ -46,7 +46,7 @@ Bộ skill đi theo vòng đời một sản phẩm: **chuẩn bị** môi trư�
 
 | Skill | Dùng để | Gọi |
 | --- | --- | --- |
-| [`implement`](skills/implement/SKILL.md) | Làm một phần việc theo spec/ticket bằng TDD, chạy typecheck và test, tự `code-review` rồi commit | 🙋 tay |
+| [`implement`](skills/implement/SKILL.md) | Làm một phần việc theo spec/ticket bằng TDD, chạy typecheck và test, commit rồi tự `code-review` mọi commit trong phiên | 🙋 tay |
 | [`implement-spec`](skills/implement-spec/SKILL.md) | Làm trọn một spec đã có ticket: chạy nhiều subagent song song theo đồ thị ticket, gộp về một nhánh tích hợp, review cuối | 🙋 tay |
 | [`code-review`](skills/code-review/SKILL.md) | Review thay đổi từ một mốc (commit, nhánh, tag) theo hai trục song song: **Standards** (đúng chuẩn code của repo?) và **Spec** (đúng điều issue/spec yêu cầu?) | 🤖 tự động |
 | [`codebase-design`](skills/codebase-design/SKILL.md) | Bộ từ vựng thiết kế "deep module": interface, seam, adapter, depth… Dùng khi thiết kế/cải thiện interface của một module, làm code dễ test và dễ cho AI đọc | 🤖 tự động |
@@ -129,7 +129,7 @@ Chạy **một lần cho mỗi repo** trước khi dùng nhóm Doc và Coding. G
 
 - **Issue tracker**: GitHub Issues, GitLab Issues, hay file markdown ngay trong repo (`.scratch/<feature>/`). Dùng GitHub/GitLab thì cần CLI `gh`/`glab` đã đăng nhập và repo đã có remote.
 - **Label triage**: ánh xạ 4 vai trò `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human` sang label thật trong repo của bạn.
-- **Bố cục domain doc**: mặc định một `GLOSSARY.md` + `docs/adr/` ở gốc repo; monorepo thì có thể mỗi context một `GLOSSARY.md`.
+- **Bố cục domain doc**: mặc định một `GLOSSARY.md` + `docs/adr/` ở gốc repo; repo có nhiều bounded context thì có thể mỗi context một `GLOSSARY.md`.
 
 Kết quả: khối `## Agent skills` trong `CLAUDE.md`/`AGENTS.md` và các file `docs/agents/*.md`. Các skill khác đọc khối này để biết đăng spec/ticket ở đâu. Chạy lại bất kỳ lúc nào để sửa.
 
@@ -211,7 +211,7 @@ Nhóm này biến ý tưởng mơ hồ thành tài liệu đủ rõ để giao c
 
 ### 2.5 💻 Coding
 
-- **Một ticket**: `/builder-skills:implement <ticket hoặc mô tả>`. Claude làm theo TDD (viết test fail trước, rồi code vừa đủ cho pass), chạy typecheck và test, gọi `code-review`, rồi commit vào nhánh hiện tại.
+- **Một ticket**: `/builder-skills:implement <ticket hoặc mô tả>`. Claude làm theo TDD (viết test fail trước, rồi code vừa đủ cho pass), chạy typecheck và test, commit vào nhánh hiện tại, rồi gọi `code-review` để soát mọi commit trong phiên và commit thêm bản sửa nếu có.
 - **Cả một spec**: `/builder-skills:implement-spec <spec>`. Claude điều phối: mỗi ticket một subagent trong worktree riêng, chạy song song theo đồ thị chặn giữa các ticket, gộp về một **nhánh tích hợp**, review và sửa lần cuối. Hợp với spec đã có ticket từ `to-tickets`.
 - **Review**: nói *"review thay đổi từ main"* hoặc *"review nhánh này"*. `code-review` chạy hai subagent song song: một bên so với chuẩn code của repo (`CODING_STANDARDS.md`, `CONTRIBUTING.md`…), một bên so với issue/spec gốc, rồi báo cáo cạnh nhau.
 - **Nghiên cứu**: nói *"nghiên cứu giúp mình API X có hỗ trợ Y không"*. `research` chạy một agent nền đọc tài liệu chính thức, mã nguồn, spec (không dựa vào bài viết lại), rồi ghi một file Markdown có trích nguồn vào chỗ repo vẫn để ghi chú. Bạn làm việc khác trong lúc chờ.

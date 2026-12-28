@@ -19,7 +19,7 @@ Mục tiêu là toàn bộ spec được hiện thực trên một **integration
 
 Các ticket không phải là một danh sách các bước. Chúng là một **task graph** với quan hệ chặn (blocking) giữa nhau. Điều đó có nghĩa là luôn có một **biên** (**frontier**) gồm những ticket đã sẵn sàng để nhận làm.
 
-Khởi động mọi subagent với một context window mới.
+Giao toàn bộ việc tay chân, kể cả debug, cho subagent; mỗi subagent khởi động với một context window mới.
 
 Giao tiếp tới và từ subagent nên thưa thớt. Giao tiếp chủ yếu qua **context pointer** (con trỏ ngữ cảnh): tới spec, ticket, ghi chú nghiên cứu, và các commit trước đó. Đừng lặp lại thông tin đã có sẵn qua các pointer.
 
@@ -46,6 +46,6 @@ Tài liệu TDD mà implementer subagent phải làm theo nằm ở `references/
 
 7. Khi mọi ticket đã xong, gọi Skill tool với `code-review` trên integration branch. Sửa mọi vấn đề mà code review nêu ra trong một **implementer subagent** mới duy nhất.
 
-8. Nếu đã có draft PR, đánh dấu nó sẵn sàng để review. Nếu không, giải quyết từng ticket theo cách issue tracker đóng việc, và báo cáo integration branch.
+8. Nếu đã có draft PR, viết lại body của nó (giữ các tham chiếu đóng issue), comment các báo cáo code review lên PR rồi đánh dấu nó sẵn sàng để review. Nếu không, giải quyết từng ticket theo cách issue tracker đóng việc, và báo cáo integration branch.
 
 9. Dọn dẹp toàn bộ worktree của các **implementer subagent**.

@@ -65,9 +65,9 @@ CHƯA đề xuất interface ở bước này. Sau khi ghi file xong, hỏi user
 
 ### 3. Vòng chất vấn (grilling)
 
-Khi user chọn một ứng viên, gọi Skill tool với "grill-me" để cùng họ đi qua cây quyết định: các ràng buộc, dependency, hình dạng của module sau khi làm sâu, những gì nằm sau seam, test nào còn giữ lại được.
+Khi user chọn một ứng viên, gọi Skill tool với "grill-with-docs" (gồm cả phần chất vấn lẫn phần quản lý `GLOSSARY.md` và ADR). Cùng họ đi qua cây quyết định: các ràng buộc, dependency, hình dạng của module sau khi làm sâu, những gì nằm sau seam, test nào còn giữ lại được.
 
-Các tác động phụ diễn ra ngay tại chỗ khi quyết định dần rõ ràng; gọi Skill tool với "grill-with-docs" (phần quản lý `GLOSSARY.md` và ADR) để giữ domain model luôn cập nhật trong lúc làm:
+Các tác động phụ diễn ra ngay tại chỗ khi quyết định dần rõ ràng:
 
 - **Đặt tên cho module sau khi làm sâu theo một khái niệm chưa có trong `GLOSSARY.md`?** Thêm thuật ngữ đó vào `GLOSSARY.md`. Nếu file chưa tồn tại thì đến lúc này mới tạo.
 - **Làm rõ một thuật ngữ còn mơ hồ trong lúc trao đổi?** Cập nhật `GLOSSARY.md` ngay lúc đó.

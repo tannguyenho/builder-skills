@@ -19,8 +19,8 @@ Prototype là **code dùng xong bỏ để trả lời một câu hỏi**. Câu 
 
 Xác định câu hỏi đang cần trả lời, dựa vào lời user, code xung quanh, hoặc hỏi user nếu họ đang có mặt:
 
-- **"Logic / state model này có ổn không?"** → [LOGIC.md](LOGIC.md). Dựng một file HTML duy nhất, chia sẻ được (nút bấm tự do cùng các tab kịch bản dẫn dắt), đẩy state machine qua những trường hợp khó suy luận trên giấy, và người không biết code cũng tự điều khiển được.
-- **"Cái này nên trông thế nào?"** → [UI.md](UI.md). Sinh vài biến thể UI khác hẳn nhau trên cùng một route, chuyển qua lại bằng một search param trên URL và một thanh nổi ở đáy màn hình.
+- **"Logic / state model này có ổn không?"** → đọc [LOGIC.md](LOGIC.md).
+- **"Cái này nên trông thế nào?"** → đọc [UI.md](UI.md).
 
 Hai nhánh tạo ra hai sản phẩm rất khác nhau, nên chọn sai là phí trắng cả prototype. Nếu câu hỏi thật sự mơ hồ và không hỏi được user, mặc định chọn nhánh khớp hơn với code xung quanh (module backend → logic; một page hay component → UI) và ghi rõ giả định đó ở đầu prototype.
 

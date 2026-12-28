@@ -14,11 +14,11 @@
 _Tránh dùng_: Purchase, transaction
 
 **Invoice**:
-Yêu cầu thanh toán gửi cho khách hàng sau khi giao hàng.
+Yêu cầu thanh toán cho một **Order**, gửi tới **Customer** của nó sau khi giao hàng.
 _Tránh dùng_: Bill, payment request
 
 **Customer**:
-Một người hoặc tổ chức đặt hàng.
+Một người hoặc tổ chức đặt một **Order**.
 _Tránh dùng_: Client, buyer, account
 ```
 
@@ -26,6 +26,7 @@ _Tránh dùng_: Client, buyer, account
 
 - **Có chính kiến.** Khi có nhiều từ cho cùng một khái niệm, chọn từ tốt nhất và liệt kê các từ còn lại dưới `_Tránh dùng_`.
 - **Định nghĩa thật gọn.** Tối đa một hoặc hai câu. Định nghĩa nó LÀ gì, không phải nó LÀM gì.
+- **In đậm các thuật ngữ khác của glossary khi chúng xuất hiện trong một định nghĩa.** Khi định nghĩa nhắc tới một thuật ngữ khác, viết nó là `**Order**`, và để phần câu xung quanh nói rõ hai khái niệm liên quan với nhau thế nào.
 - **Chỉ đưa vào những thuật ngữ riêng của context dự án này.** Các khái niệm lập trình chung (timeout, kiểu lỗi, pattern tiện ích) không thuộc về đây, kể cả khi dự án dùng chúng rất nhiều. Trước khi thêm một thuật ngữ, hãy tự hỏi: đây là khái niệm riêng của context này, hay là khái niệm lập trình chung? Chỉ loại thứ nhất mới được đưa vào.
 - **Nhóm thuật ngữ dưới các heading con** khi tự nhiên hình thành các cụm. Nếu mọi thuật ngữ thuộc về một mảng thống nhất duy nhất, một danh sách phẳng là được.
 

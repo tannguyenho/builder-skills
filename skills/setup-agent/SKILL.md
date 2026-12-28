@@ -30,18 +30,18 @@ Xem repo hiện tại để nắm trạng thái ban đầu. Đọc những gì �
 
 - `git remote -v` và `.git/config`: đây có phải repo GitHub không? Repo nào?
 - `AGENTS.md` và `CLAUDE.md` ở gốc repo: có file nào tồn tại không? Đã có mục `## Agent skills` trong file nào chưa?
-- `GLOSSARY.md` và `GLOSSARY-MAP.md` ở gốc repo, cùng các file kiểu cũ `CONTEXT.md` / `CONTEXT-MAP.md`. Nếu có file kiểu cũ, đề nghị `git mv` sang tên `GLOSSARY` tương ứng và sửa lại các tên đó trong `docs/agents/domain.md`.
+- `GLOSSARY.md` và `GLOSSARY-MAP.md` ở gốc repo, cùng các file kiểu cũ `CONTEXT.md` / `CONTEXT-MAP.md`. Nếu có file kiểu cũ và nó là glossary thuật ngữ domain (chứ không phải, chẳng hạn, file ngữ cảnh agent mà `CLAUDE.md` trỏ tới), đề nghị `git mv` sang tên `GLOSSARY` tương ứng và sửa lại các tên đó trong `docs/agents/domain.md`.
 - `docs/adr/` và mọi thư mục `src/*/docs/adr/`
 - `docs/agents/`: kết quả từ lần chạy trước của skill này đã tồn tại chưa?
 - `.scratch/`: dấu hiệu repo đang dùng quy ước issue tracker bằng markdown cục bộ
 - Skill `triage` đã được cài chưa? (có thư mục skill `triage` nằm cạnh skill này, hoặc `triage` có trong danh sách skill khả dụng của bạn.) Điều này quyết định Mục B có chạy hay không.
-- Dấu hiệu monorepo: có `pnpm-workspace.yaml`, trường `workspaces` trong `package.json`, hoặc `packages/*` có nội dung và mỗi package có `src/` riêng. Những dấu hiệu này chỉ xuất hiện ở repo thật sự lớn, nhiều package; không có chúng nghĩa là repo một context (**single-context**), tức gần như mọi repo.
+- Các [bounded context](https://martinfowler.com/bliki/BoundedContext.html) (theo nghĩa của DDD). Gần như mọi repo chỉ có một.
 
 ### 2. Trình bày kết quả và hỏi
 
 Tóm tắt những gì đã có và những gì còn thiếu. Sau đó đi lần lượt từng mục. Mỗi mục một câu trả lời, xong rồi mới sang mục tiếp.
 
-Mở đầu mỗi mục bằng phương án được khuyến nghị để user có thể đồng ý chỉ bằng một từ. Chỉ thêm một dòng giải thích khi lựa chọn thật sự rẽ nhánh; bỏ hẳn mục nào mà bước khảo sát đã trả lời rồi (Mục B khi `triage` chưa được cài, Mục C khi không phải monorepo).
+Mở đầu mỗi mục bằng phương án được khuyến nghị để user có thể đồng ý chỉ bằng một từ. Chỉ thêm một dòng giải thích khi lựa chọn thật sự rẽ nhánh; bỏ hẳn mục nào mà bước khảo sát đã trả lời rồi (Mục B khi `triage` chưa được cài, Mục C khi chỉ có một bounded context).
 
 **Mục A: Issue tracker.**
 
@@ -54,7 +54,7 @@ Lập trường mặc định: bộ skill này được thiết kế cho GitHub.
 - **Markdown cục bộ**: issue là các file trong `.scratch/<feature>/` ngay trong repo (hợp với dự án làm một mình hoặc repo không có remote)
 - **Khác** (Jira, Linear, v.v.): nhờ user mô tả quy trình trong một đoạn văn; skill sẽ ghi lại nguyên văn dạng văn xuôi tự do
 
-Ghi lựa chọn vào `docs/agents/issue-tracker.md`. Template GitHub và GitLab có một cờ "PR là kênh nhận yêu cầu" (**PRs as a request surface**), mặc định **tắt**. Cứ để tắt và đừng nhắc tới: user nào muốn đưa PR từ bên ngoài vào hàng đợi triage có thể tự bật cờ này trong file sau.
+Ghi lựa chọn vào `docs/agents/issue-tracker.md`. Template GitHub và GitLab có một cờ "PR là kênh nhận yêu cầu" (**PRs as a request surface**), mặc định **tắt**. Cứ để tắt: user nào muốn đưa PR từ bên ngoài vào hàng đợi triage có thể tự bật cờ này trong file sau.
 
 Tracker GitHub hoặc GitLab cần một repo truy cập được. Khi user chọn một trong hai mà chưa có `git remote` nào trỏ tới host đó, hỏi user URL repo rồi nối vào (`git init` nếu cần, `git remote add origin <url>`) trước khi đi tiếp. Coi là xong khi `gh repo view` / `glab repo view` in ra được project từ bên trong thư mục này; nếu không được, dừng lại và nói cho user biết còn thiếu gì.
 
@@ -68,7 +68,7 @@ Mặc định là năm vai trò chuẩn, chuỗi label của mỗi vai trò trù
 
 **Mục C: Tài liệu domain.** Mặc định là **single-context** (một `GLOSSARY.md` + `docs/adr/` ở gốc repo). Cách này hợp với gần như mọi repo; cứ ghi mà không cần hỏi.
 
-Chỉ đề xuất **multi-context** (một `GLOSSARY-MAP.md` ở gốc trỏ tới các file `GLOSSARY.md` riêng cho từng context) khi bước khảo sát tìm thấy dấu hiệu monorepo. Khi đó xác nhận với user họ muốn bố cục nào.
+Chỉ đề xuất **multi-context** (một `GLOSSARY-MAP.md` ở gốc trỏ tới các file `GLOSSARY.md` riêng cho từng context) khi bước khảo sát tìm thấy nhiều bounded context. Khi đó xác nhận với user họ muốn bố cục nào.
 
 ### 3. Xác nhận và chỉnh sửa
 
@@ -109,6 +109,8 @@ Khối cần ghi:
 [tóm tắt một dòng về bố cục: "single-context" hoặc "multi-context"]. Xem `docs/agents/domain.md`.
 ```
 
+Với GitLab, kết thúc phần tóm tắt `### Issue tracker` bằng câu: "Viết mô tả merge request (MR) bằng skill `pr`."
+
 Chỉ thêm khối con `### Triage labels`, và chỉ ghi `docs/agents/triage-labels.md`, khi `triage` đã được cài và Mục B đã chạy. Nếu không, bỏ cả hai.
 
 Khi Mục B đã chạy trên GitHub hoặc GitLab, tạo mọi label đã cấu hình mà tracker còn thiếu (`gh label create` / `glab label create`).
@@ -125,4 +127,4 @@ Với issue tracker "khác", tự viết `docs/agents/issue-tracker.md` từ đ�
 
 ### 5. Hoàn tất
 
-Báo user rằng việc thiết lập đã xong và những skill engineering nào từ giờ sẽ đọc các file này. Nhắc rằng sau này họ có thể sửa trực tiếp `docs/agents/*.md`; chỉ cần chạy lại `/setup-agent` khi muốn đổi issue tracker hoặc làm lại từ đầu.
+Báo user rằng việc thiết lập đã xong. Nhắc rằng sau này họ có thể sửa trực tiếp `docs/agents/*.md`; chỉ cần chạy lại `/setup-agent` khi muốn đổi issue tracker hoặc làm lại từ đầu.

@@ -90,9 +90,9 @@ KHÔNG đóng hay sửa bất kỳ issue cha nào.
 
 <issue-template>
 
-## Issue cha
+## Issue cha (tuỳ chọn)
 
-Tham chiếu tới issue cha trên tracker (nếu nguồn là một issue có sẵn, nếu không thì bỏ mục này).
+Tiêu đề của issue cha, theo sau là tham chiếu của nó trên tracker.
 
 ## Cần làm
 

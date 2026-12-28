@@ -3,8 +3,8 @@
   "upstreams": {
     "mattpocock/skills": {
       "url": "https://github.com/mattpocock/skills",
-      "synced_commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
-      "synced_at": "2026-11-06",
+      "synced_commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
+      "synced_at": "2026-12-28",
       "scan": [
         "skills/engineering/",
         "skills/productivity/"
@@ -149,7 +149,7 @@
         "skills/engineering/improve-codebase-architecture/"
       ],
       "adaptations": [
-        "grilling → grill-me; domain-modeling → grill-with-docs; chữ hiển thị trong báo cáo HTML dịch tiếng Việt, class/code giữ nguyên."
+        "Upstream gọi cả grilling lẫn domain-modeling → ở đây gọi một lần grill-with-docs (đã gộp cả hai); chữ hiển thị trong báo cáo HTML dịch tiếng Việt, class/code giữ nguyên."
       ]
     },
     "research": {

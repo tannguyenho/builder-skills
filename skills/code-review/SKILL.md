@@ -12,7 +12,7 @@ description: >-
 
 # Code Review
 
-Review hai trục trên diff giữa `HEAD` và một mốc cố định do user đưa ra:
+Review hai trục trên các thay đổi kể từ một mốc cố định do user đưa ra:
 
 - **Standards** (chuẩn code): code có tuân theo các chuẩn code đã được ghi lại trong repo này không?
 - **Spec** (đặc tả): code có hiện thực trung thành issue / spec gốc không?
@@ -27,7 +27,7 @@ Issue tracker lẽ ra đã được cung cấp cho bạn. Nếu chưa, bảo use
 
 Bất cứ thứ gì user nói chính là mốc cố định (một commit SHA, tên branch, tag, `main`, `HEAD~5`, v.v.). Nếu họ không nêu, hãy hỏi.
 
-Ghi lại lệnh diff một lần: `git diff <fixed-point>...HEAD` (ba chấm, để so sánh với merge-base). Đồng thời ghi lại danh sách commit qua `git log <fixed-point>..HEAD --oneline`.
+Diff là `git diff --merge-base <fixed-point>` (gồm cả thay đổi chưa commit) cộng với các file chưa được track (`git ls-files --others --exclude-standard`). Liệt kê commit bằng `git log <fixed-point>..HEAD --oneline`.
 
 Trước khi đi tiếp, xác nhận mốc cố định resolve được (`git rev-parse <fixed-point>`) và diff không rỗng. Một ref sai hoặc diff rỗng phải fail ở đây, chứ không phải bên trong hai sub-agent song song.
 
@@ -70,15 +70,15 @@ Gọi cả hai sub-agent cùng lúc, ở foreground, và tổng hợp các báo 
 
 **Prompt cho sub-agent Standards** cần có:
 
-- Lệnh diff đầy đủ và danh sách commit.
+- Cả hai lệnh diff và danh sách commit.
 - Danh sách các file nguồn chuẩn code bạn tìm được ở bước 3, **cộng với bộ smell nền ở bước 3** dán nguyên văn đầy đủ (sub-agent không có cách nào khác để biết nó).
-- Yêu cầu: "Báo cáo, theo từng file/hunk khi phù hợp, (a) mọi chỗ diff vi phạm một chuẩn đã ghi lại: dẫn nguồn chuẩn (file + quy tắc); và (b) mọi smell trong bộ nền mà bạn phát hiện: gọi tên nó và trích hunk. Phân biệt vi phạm cứng với phán đoán: vi phạm chuẩn đã ghi lại có thể là cứng, nhưng smell trong bộ nền luôn là phán đoán, và chuẩn đã ghi lại của repo được ưu tiên hơn bộ nền. Bỏ qua bất cứ thứ gì tooling đã cưỡng chế. Dưới 400 từ."
+- Yêu cầu: "Báo cáo, theo từng file/hunk khi phù hợp, (a) mọi chỗ diff vi phạm một chuẩn đã ghi lại: dẫn nguồn chuẩn (file + quy tắc); và (b) mọi smell trong bộ nền mà bạn phát hiện: gọi tên nó và trích hunk. Phân biệt vi phạm cứng với phán đoán: vi phạm chuẩn đã ghi lại có thể là cứng, nhưng smell trong bộ nền luôn là phán đoán, và chuẩn đã ghi lại của repo được ưu tiên hơn bộ nền. Bỏ qua bất cứ thứ gì tooling đã cưỡng chế."
 
 **Prompt cho sub-agent Spec** cần có:
 
-- Lệnh diff và danh sách commit.
+- Cả hai lệnh diff và danh sách commit.
 - Đường dẫn hoặc nội dung đã lấy về của spec.
-- Yêu cầu: "Báo cáo: (a) các yêu cầu spec đưa ra mà còn thiếu hoặc mới làm một phần; (b) hành vi trong diff không được yêu cầu (phình phạm vi — scope creep); (c) các yêu cầu trông như đã được hiện thực nhưng cách hiện thực có vẻ sai. Trích dòng spec cho mỗi phát hiện. Dưới 400 từ."
+- Yêu cầu: "Báo cáo: (a) các yêu cầu spec đưa ra mà còn thiếu hoặc mới làm một phần; (b) hành vi trong diff không được yêu cầu (phình phạm vi — scope creep); (c) các yêu cầu trông như đã được hiện thực nhưng cách hiện thực có vẻ sai. Trích dòng spec cho mỗi phát hiện."
 
 Nếu không có spec, bỏ qua sub-agent Spec và ghi chú điều này trong báo cáo cuối.
 
