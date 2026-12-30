@@ -86,7 +86,7 @@ Sau tất cả đối thủ:
 - Kênh nào bị khai thác chưa tới (cơ hội)
 - Thắng ở đâu khi ngân sách hạn chế (quick win)
 
-## Chỗ thiếu dữ liệu
+## Khoảng trống dữ liệu
 - [Đối thủ không có hoạt động marketing nhìn thấy được]
 - [Kênh bạn không đánh giá được]
 
@@ -191,7 +191,7 @@ Những chủ đề quan trọng với thị trường nhưng chưa đối thủ
 - {chủ đề 1} — vì sao quan trọng, vì sao chưa ai làm
 - {chủ đề 2}
 
-## Chỗ thiếu dữ liệu
+## Khoảng trống dữ liệu
 - [Đối thủ không có dữ liệu tuyển dụng công khai]
 - [Công ty tư nhân không có thông tin gọi vốn]
 

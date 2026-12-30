@@ -99,7 +99,7 @@ Giữ nguyên cấu trúc đợt hiện tại:
 
 **Tổng: 9 agent**, 5-6 vòng tìm kiếm mỗi agent
 
-Ba agent mới không có mẫu riêng. Dựng prompt từ mẫu gần nhất, giữ nguyên bố cục (bối cảnh, các vòng tìm, định dạng đầu ra, mục Chỗ thiếu dữ liệu và Nguồn), chỉ thay phần nhiệm vụ bằng mô tả ở trên:
+Ba agent mới không có mẫu riêng. Dựng prompt từ mẫu gần nhất, giữ nguyên bố cục (bối cảnh, các vòng tìm, định dạng đầu ra, mục Khoảng trống dữ liệu và Nguồn), chỉ thay phần nhiệm vụ bằng mô tả ở trên:
 
 | Agent | Dựng từ mẫu | Ghi vào |
 |-------|-------------|---------|

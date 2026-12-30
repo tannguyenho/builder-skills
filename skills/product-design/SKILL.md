@@ -176,11 +176,11 @@ Phase 3 cần WebSearch. Trong Claude Code, tool này luôn có — nếu user c
 
 ### Nguyên tắc nghiên cứu
 
-- Mỗi agent thực hiện **tối thiểu 5-8 lượt tìm kiếm web**, mỗi vòng đào sâu hơn
+- Số vòng tìm kiếm theo mức độ sâu đã chọn (xem `research-scaling.md`), mỗi vòng ít nhất 2 lượt tìm web, vòng sau đào sâu hơn
 - Đối chiếu chéo mọi phát hiện quan trọng qua 2-3 nguồn độc lập
 - Xếp hạng chất lượng nguồn (Tier 1: báo cáo của hãng phân tích, Tier 2: báo công nghệ, Tier 3: blog/mạng xã hội)
 - Định lượng mọi thứ — "$4.2B với CAGR 12.3%" chứ không phải "thị trường đang tăng trưởng"
-- Ghi ngày cho mọi dữ liệu và gắn cờ những gì cũ hơn 18 tháng
+- Ghi ngày cho mọi dữ liệu và gắn cờ những gì cũ hơn 12 tháng
 - Ghi nhận mâu thuẫn giữa các nguồn thay vì chọn một
 
 ### Các wave nghiên cứu

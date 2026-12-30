@@ -211,7 +211,8 @@
         "Đổi tên từ startup-design; không nhắc startup-pitch/startup-positioning.",
         "Ngôn ngữ đầu ra mặc định tiếng Việt (gốc: tiếng Anh).",
         "Nhãn [Data]/[Estimate]/[Assumption]/… và GO/NO-GO giữ tiếng Anh.",
-        "Thuật ngữ thống nhất với product-competitors: nhãn DATA GAP (thay KHOẢNG TRỐNG DỮ LIỆU), Red Flags/Yellow Flags (thay Cờ đỏ/Cờ vàng, kể cả footer trong output-guidelines.md và cột bảng benchmark), 'Không phát hiện flag nào', 'file bàn giao'; [Opinion] mô tả là 'đánh giá phân tích'. Audit 2026-11-06, mục 6."
+        "Thuật ngữ thống nhất với product-competitors: nhãn DATA GAP (thay KHOẢNG TRỐNG DỮ LIỆU), Red Flags/Yellow Flags (thay Cờ đỏ/Cờ vàng, kể cả footer trong output-guidelines.md và cột bảng benchmark), 'Không phát hiện flag nào', 'file bàn giao'; [Opinion] mô tả là 'đánh giá phân tích'. Audit 2026-11-06, mục 6.",
+        "Thống nhất với product-competitors: số vòng tìm theo research-scaling.md (mỗi vòng ≥2 lượt) thay cho 'tối thiểu 5-8 lượt, 4 vòng'; ngưỡng dữ liệu cũ 12 tháng thay cho 18 tháng."
       ]
     },
     "product-competitors": {
@@ -235,7 +236,8 @@
         "SKILL.md § Giai đoạn 1.5: user đã chọn mức (nhanh/kỹ…) thì báo mức và bắt đầu luôn, không chờ. Audit 2026-11-06, mục 14.",
         "research-wave-2/3: '{danh sách từ Đợt A}' → '{danh sách đối thủ từ Đợt 1}'. Audit 2026-11-06, mục 15.",
         "description: bỏ các câu kích hoạt tiếng Anh trùng nghĩa (pricing comparison, competitor pricing, market players, competitive intelligence, who else is in this space, competitive moat). Audit 2026-11-06, mục 16.",
-        "SKILL.md § 'Quy tắc trung thực': rút còn 2 dòng trỏ tới references/honesty-protocol.md. Audit 2026-11-06, mục 17."
+        "SKILL.md § 'Quy tắc trung thực': rút còn 2 dòng trỏ tới references/honesty-protocol.md. Audit 2026-11-06, mục 17.",
+        "Tên mục 'Data Gaps' dịch là 'Khoảng trống dữ liệu' (giống product-design), thay cho 'Chỗ thiếu dữ liệu'."
       ]
     }
   }

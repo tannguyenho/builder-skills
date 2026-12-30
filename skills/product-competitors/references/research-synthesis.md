@@ -84,8 +84,8 @@ Với mỗi rủi ro:
 
 {Đoạn giải thích điều này có ý nghĩa gì với một người mới gia nhập}
 
-## Chỗ thiếu dữ liệu & Giới hạn nghiên cứu
-Gom mọi chỗ thiếu dữ liệu từ các file nghiên cứu thô vào một mục duy nhất. Với mỗi chỗ thiếu:
+## Khoảng trống dữ liệu & Giới hạn nghiên cứu
+Gom mọi khoảng trống dữ liệu từ các file nghiên cứu thô vào một mục duy nhất. Với mỗi chỗ thiếu:
 - Dữ liệu nào đang thiếu
 - Vì sao nó quan trọng cho việc ra quyết định
 - Cách lấp nó (hành động cụ thể founder có thể làm)

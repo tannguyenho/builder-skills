@@ -43,7 +43,7 @@ Mọi file bàn giao phải kết thúc bằng mục Red Flags và Yellow Flags.
 - File ghi "Không phát hiện flag nào" trong khi nội dung rõ ràng có rủi ro
 
 ### 6. Dữ liệu cũ
-Gắn cờ mọi điểm dữ liệu cũ hơn 18 tháng mà không được ghi chú là có thể đã lỗi thời.
+Gắn cờ mọi điểm dữ liệu cũ hơn 12 tháng mà không được ghi chú là có thể đã lỗi thời.
 
 ### 7. Trùng nguồn
 Gắn cờ khi cùng một nguồn được dùng làm "xác nhận độc lập" ở nhiều chỗ. Hai khẳng định cùng trích một bài blog thì không có kiểm chứng độc lập.

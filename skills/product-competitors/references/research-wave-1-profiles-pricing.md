@@ -98,7 +98,7 @@ Các sản phẩm không phải đối thủ trực tiếp nhưng tranh cùng m�
 - {giải pháp liền kề 2}
 Gồm: nền tảng rộng hơn có chồng lấn một phần tính năng, cách làm thủ công/offline, công cụ từ các nhóm sản phẩm lân cận có thể mở rộng sang mảng này.
 
-## Chỗ thiếu dữ liệu
+## Khoảng trống dữ liệu
 - [Những gì bạn không tìm được và vì sao điều đó quan trọng]
 
 Lưu vào: {project-name}/raw/competitor-profiles.md
@@ -178,7 +178,7 @@ Sau tất cả đối thủ:
 - **Khoảng trống về giá:** {nơi còn chỗ để định vị — mức giá hoặc mô hình chưa được phục vụ}
 - **Mẫu chi phí chuyển đổi:** {chi phí chuyển đổi trong thị trường này cao hay thấp?}
 
-## Chỗ thiếu dữ liệu
+## Khoảng trống dữ liệu
 - [Đối thủ ẩn giá/giá theo thoả thuận riêng]
 - [Giá Enterprise không tìm được]
 

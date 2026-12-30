@@ -4,11 +4,11 @@ Các nguyên tắc này áp dụng cho TẤT CẢ agent nghiên cứu ở mọi 
 
 ## Nghiên cứu sâu theo vòng lặp
 
-Mỗi agent thực hiện **tối thiểu 5-8 lượt tìm kiếm web**, chia thành các vòng tuần tự, vòng sau đào sâu hơn:
+Số vòng theo mức độ sâu đã chọn (xem `research-scaling.md`); mỗi vòng ít nhất 2 lượt tìm web, càng về sau càng đào sâu. Thứ tự vòng gợi ý:
 - Vòng 1: Truy vấn tổng quan rộng
 - Vòng 2: Đào sâu vào các phát hiện cụ thể từ Vòng 1
 - Vòng 3: Đối chiếu chéo và kiểm chứng
-- Vòng 4: Kiểm tra thực tế và các trường hợp biên
+- Vòng 4 trở đi: Kiểm tra thực tế và các trường hợp biên
 
 KHÔNG dừng sau một truy vấn duy nhất. Lượt tìm đầu tiên cho bạn bề mặt — các lượt tìm tiếp theo mới cho bạn insight.
 
@@ -41,7 +41,7 @@ Khẳng định mơ hồ là vô giá trị. Luôn cố tìm con số:
 
 ## Ghi ngày
 
-Luôn ghi thời điểm dữ liệu được công bố. Gắn cờ mọi thứ cũ hơn 18 tháng là có thể đã lỗi thời. Thị trường có thể thay đổi đáng kể trong khoảng đó, nhất là ngành công nghệ.
+Luôn ghi thời điểm dữ liệu được công bố. Gắn cờ mọi thứ cũ hơn 12 tháng là có thể đã lỗi thời. Thị trường có thể thay đổi đáng kể trong khoảng đó, nhất là ngành công nghệ.
 
 ## Xử lý khi nghiên cứu thất bại
 

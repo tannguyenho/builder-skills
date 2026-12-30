@@ -31,8 +31,8 @@ Xác minh rằng mức độ tin cậy khớp với bằng chứng:
 - Một khẳng định có nhiều nguồn Tier 1 không nên bị xếp **Thấp**
 - Mọi mục chính phải có mức độ tin cậy
 
-### 4. Khai báo chỗ thiếu dữ liệu
-`competitors-report.md` phải có mục Chỗ thiếu dữ liệu & Giới hạn nghiên cứu, gom chỗ thiếu của mọi file thô. Gắn cờ:
+### 4. Khai báo khoảng trống dữ liệu
+`competitors-report.md` phải có mục Khoảng trống dữ liệu & Giới hạn nghiên cứu, gom khoảng trống dữ liệu của mọi file thô. Gắn cờ:
 - File thiếu hẳn mục này
 - Các mục (ở bất kỳ file bàn giao nào) mà dữ liệu rõ ràng mỏng nhưng không khai báo chỗ thiếu
 - Chỗ thiếu (các dòng `DATA GAP`) được nêu trong file thô nhưng không được đưa vào mục này
@@ -115,7 +115,7 @@ Cải thiện nhỏ và quan sát.
 - [ ] Mọi khẳng định định lượng đều có nhãn
 - [ ] Không phát hiện mâu thuẫn nội bộ
 - [ ] Mức tin cậy nhất quán với bằng chứng
-- [ ] competitors-report.md có mục Chỗ thiếu dữ liệu, gom đủ từ file thô
+- [ ] competitors-report.md có mục Khoảng trống dữ liệu, gom đủ từ file thô
 - [ ] Mọi file bàn giao (trừ battle card) đều có Red Flags/Yellow Flags
 - [ ] Không có dữ liệu cũ chưa được ghi chú
 - [ ] Không có xác nhận giả do trùng nguồn

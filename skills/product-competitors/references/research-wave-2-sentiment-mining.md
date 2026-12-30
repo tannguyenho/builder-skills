@@ -19,7 +19,7 @@ Một số thị trường (đặc biệt B2B, ngách, hoặc nhóm sản phẩm
 2. Tìm case study và lời chứng thực (testimonial) trên website đối thủ — rút ra ngôn ngữ được dùng
 3. Tìm "{competitor name} experience" hoặc "{competitor name} honest review" trên blog và YouTube
 4. Dựa nhiều hơn vào khai thác diễn đàn (Đợt B2) để lấy ý kiến không qua chọn lọc
-5. Khai báo rõ sự khan hiếm trong mục Chỗ thiếu dữ liệu — "chỉ tìm được X review trên các nền tảng" bản thân đã là thông tin có giá trị (nó báo hiệu thị trường còn non hoặc ít người chuyển đổi)
+5. Khai báo rõ sự khan hiếm trong mục Khoảng trống dữ liệu — "chỉ tìm được X review trên các nền tảng" bản thân đã là thông tin có giá trị (nó báo hiệu thị trường còn non hoặc ít người chuyển đổi)
 Luôn kèm ít nhất 2-3 trích dẫn nguyên văn cho mỗi đối thủ, kể cả khi chúng đến từ bài blog, tweet hay bình luận diễn đàn chứ không phải nền tảng review chính thức.
 
 QUY TRÌNH NGHIÊN CỨU:
@@ -91,7 +91,7 @@ Sau tất cả đối thủ:
 
 Nỗi đau chung của nhiều đối thủ = vấn đề mang tính cấu trúc của thị trường = cơ hội lớn nhất.
 
-## Chỗ thiếu dữ liệu
+## Khoảng trống dữ liệu
 - [Đối thủ có ít review]
 - [Nền tảng chưa kiểm tra]
 
@@ -139,7 +139,7 @@ bằng chứng bổ sung để khai thác ngôn ngữ.
 Không xin cookie, session, API key, ảnh chụp màn hình hay quyền truy cập trực
 tiếp vào tài khoản. Chỉ rút ra ngôn ngữ khách hàng được trích dẫn, URL, mốc thời
 gian và nhãn nguồn, rồi đánh dấu gói này là bằng chứng do user cung cấp trong
-mục Chỗ thiếu dữ liệu và Nguồn.
+mục Khoảng trống dữ liệu và Nguồn.
 
 ĐỊNH DẠNG ĐẦU RA:
 
@@ -191,7 +191,7 @@ Gom các lý do người dùng rời bỏ đối thủ:
 |--------|---------------------|-----------|----------|
 | {reason} | {những bên nào} | thường gặp / thỉnh thoảng | cao / trung bình |
 
-## Chỗ thiếu dữ liệu
+## Khoảng trống dữ liệu
 - [Cộng đồng không tìm thấy hoặc không hoạt động cho nhóm sản phẩm này]
 - [Đối thủ không hiện diện trên diễn đàn]
 

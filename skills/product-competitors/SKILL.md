@@ -122,7 +122,7 @@ Khi giao cho agent: dán nguyên khối mẫu, kèm đường dẫn tuyệt đ�
 
 Skill này cần WebSearch để có dữ liệu thật. Nếu WebSearch không có hoặc bị từ chối, chuyển sang **Chế độ Knowledge-Based**: dùng dữ liệu huấn luyện, đánh dấu mọi phát hiện bằng **[Knowledge-Based — cần tự kiểm chứng]**, và hạ mức độ tin cậy xuống một bậc.
 
-> **Tham khảo:** Đọc `references/research-principles.md` trước khi bắt đầu bất kỳ đợt nào. File này định nghĩa các bậc chất lượng nguồn, quy tắc đối chiếu chéo, và cách xử lý chỗ thiếu dữ liệu.
+> **Tham khảo:** Đọc `references/research-principles.md` trước khi bắt đầu bất kỳ đợt nào. File này định nghĩa các bậc chất lượng nguồn, quy tắc đối chiếu chéo, và cách xử lý khoảng trống dữ liệu.
 
 ### Đợt 1: Hồ sơ đối thủ + Thông tin giá
 
@@ -179,7 +179,7 @@ Tổng hợp là nơi dữ liệu đối thủ thô trở thành chiến lược
 3. Chỉ ra mâu thuẫn giữa các nguồn và giải thích nên tin nguồn nào
 4. Chấm độ tin cậy cho mỗi khẳng định lớn (Cao / Trung bình / Thấp)
 5. Làm rõ hàm ý chiến lược — không chỉ dữ kiện, mà dữ kiện đó có nghĩa là gì
-6. Gom mọi chỗ thiếu dữ liệu từ các file thô vào một mục riêng "Chỗ thiếu dữ liệu & Giới hạn nghiên cứu" trong competitors-report — phân tích nào cũng có điểm mù, nói rõ chúng ra giúp tránh tự tin sai chỗ
+6. Gom mọi khoảng trống dữ liệu từ các file thô vào một mục riêng "Khoảng trống dữ liệu & Giới hạn nghiên cứu" trong competitors-report — phân tích nào cũng có điểm mù, nói rõ chúng ra giúp tránh tự tin sai chỗ
 7. Đưa cả các giải pháp liền kề vào (nền tảng rộng hơn, cách làm thủ công, công cụ từ nhóm sản phẩm lân cận) — khách hàng không chỉ chọn giữa các đối thủ trực tiếp, họ chọn giữa các phương án "tạm đủ dùng" từ các mảng lân cận
 
 ### Các file đầu ra
@@ -214,7 +214,7 @@ Sau khi tổng hợp xong và mọi file bàn giao đã được viết, chạy 
 
 ### Quy trình
 
-1. Tạo agent **V1: Kiểm chứng (Verification)** — agent đọc tất cả file bàn giao và kiểm tra: khẳng định không gắn nhãn, mâu thuẫn nội bộ, độ nhất quán của mức tin cậy, thiếu mục chỗ thiếu dữ liệu, thiếu Red Flags/Yellow Flags, dữ liệu cũ, và việc dùng trùng một nguồn như thể đối chiếu độc lập
+1. Tạo agent **V1: Kiểm chứng (Verification)** — agent đọc tất cả file bàn giao và kiểm tra: khẳng định không gắn nhãn, mâu thuẫn nội bộ, độ nhất quán của mức tin cậy, thiếu mục khoảng trống dữ liệu, thiếu Red Flags/Yellow Flags, dữ liệu cũ, và việc dùng trùng một nguồn như thể đối chiếu độc lập
 2. V1 cũng chạy các kiểm tra riêng của product-competitors: battle card nhất quán với báo cáo, ma trận khớp với hồ sơ, bức tranh giá nhất quán với hồ sơ, các file bàn giao ăn khớp với nhau
 3. V1 tạo ra `{project-name}/verification-report.md`
 4. **Nếu có vấn đề Nghiêm trọng (Critical):** Dừng lại và trình bày cho user. Hỏi: sửa trước, hay cứ tiếp tục như hiện tại?
@@ -245,7 +245,7 @@ Chỉ đọc những gì cần cho giai đoạn hiện tại.
 | File | Khi nào đọc | ~Số dòng | Mục đích |
 |------|-------------|--------|---------|
 | `honesty-protocol.md` | Đầu phiên | ~72 | Toàn bộ quy tắc trung thực kèm anti-pattern |
-| `research-principles.md` | Trước khi bắt đầu Giai đoạn 2 | ~62 | Chất lượng nguồn, đối chiếu chéo, chỗ thiếu dữ liệu, thị trường không nói tiếng Anh |
+| `research-principles.md` | Trước khi bắt đầu Giai đoạn 2 | ~62 | Chất lượng nguồn, đối chiếu chéo, khoảng trống dữ liệu, thị trường không nói tiếng Anh |
 | `research-wave-1-profiles-pricing.md` | Khi chạy Đợt 1 | ~186 | Mẫu agent cho hồ sơ + giá |
 | `research-wave-2-sentiment-mining.md` | Khi chạy Đợt 2 | ~199 | Mẫu agent cho khai thác review + diễn đàn |
 | `research-wave-3-gtm-signals.md` | Khi chạy Đợt 3 | ~199 | Mẫu agent cho GTM + tín hiệu chiến lược |
