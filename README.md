@@ -4,65 +4,65 @@ Bộ skill phù hợp nhất khi chạy trên Claude
 
 Bộ skill đi theo vòng đời một sản phẩm: **chuẩn bị** môi trường → **nghĩ sản phẩm** → **dựng Figma** → **viết tài liệu** → **code** → **cải thiện agent**.
 
-**Cách gọi:** cột *Gọi* ghi `🙋 tay` nghĩa là skill chỉ chạy khi bạn gõ lệnh slash (vd `/builder-skills:to-spec`), vì nó làm việc lớn hoặc ghi ra ngoài; `🤖 tự động` nghĩa là Claude tự gọi khi câu bạn nói khớp mô tả, bạn vẫn gõ lệnh slash được.
+**Cách chạy:** `⌨️ gõ lệnh` nghĩa là skill chỉ chạy khi bạn gõ lệnh slash (vd `/builder-skills:to-spec`), vì nó làm việc lớn hoặc ghi ra ngoài (issue tracker, file, commit). `💬 tự hiểu` nghĩa là Claude tự dùng skill khi câu bạn nói khớp mô tả (vd "grill kế hoạch này giúp tôi"); bạn vẫn gõ lệnh slash được.
 
 ## Danh sách skill
 
 ### ⚙️ Setup — chuẩn bị môi trường
 
-| Skill | Dùng để | Gọi |
+| Skill | Dùng để | Cách chạy |
 | --- | --- | --- |
-| [`setup-agent`](skills/setup-agent/SKILL.md) | Cấu hình repo cho các skill doc/coding: chọn issue tracker (GitHub, GitLab hay file local), bộ label triage, bố cục tài liệu domain. Ghi khối `## Agent skills` vào `CLAUDE.md`/`AGENTS.md`. **Chạy một lần trước** khi dùng `to-spec`, `to-tickets`, `triage`, `wayfinder`, `implement-spec`, `code-review` | 🙋 tay |
-| [`init-figma-design`](skills/init-figma-design/SKILL.md) | Dựng kiến trúc Figma cho app mới (Team → Folder → File) và ghi link vào `ARCHITECTURE.md` | 🤖 tự động |
-| [`init-project`](skills/init-project/SKILL.md) | Dựng khung repo cho dự án mới: folder `context/ design/ apps/ docs/ planning/ scripts/ source/` kèm `CLAUDE.md` từng folder, rule bốn tầng component `_EL_/_MC_/_SF_/_TP_`, design token, khung `apps/` theo stack (Tauri, Web React hoặc chưa chốt), rồi chạy `setup-agent` | 🙋 tay |
+| [`setup-agent`](skills/setup-agent/SKILL.md) | Cấu hình repo cho các skill doc/coding: chọn issue tracker (GitHub, GitLab hay file local), bộ label triage, bố cục tài liệu domain. Ghi khối `## Agent skills` vào `CLAUDE.md`/`AGENTS.md`. **Chạy một lần trước** khi dùng `to-spec`, `to-tickets`, `triage`, `wayfinder`, `implement-spec`, `code-review` | ⌨️ gõ lệnh |
+| [`init-figma-design`](skills/init-figma-design/SKILL.md) | Dựng kiến trúc Figma cho app mới (Team → Folder → File) và ghi link vào `ARCHITECTURE.md` | 💬 tự hiểu |
+| [`init-project`](skills/init-project/SKILL.md) | Dựng khung repo cho dự án mới: folder `context/ design/ apps/ docs/ planning/ scripts/ source/` kèm `CLAUDE.md` từng folder, rule bốn tầng component `_EL_/_MC_/_SF_/_TP_`, design token, khung `apps/` theo stack (Tauri, Web React hoặc chưa chốt), rồi chạy `setup-agent` | ⌨️ gõ lệnh |
 
 ### 🚀 Start product — khởi động sản phẩm
 
-| Skill | Dùng để | Gọi |
+| Skill | Dùng để | Cách chạy |
 | --- | --- | --- |
-| [`product-design`](skills/product-design/SKILL.md) | Thiết kế và thẩm định một ý tưởng sản phẩm từ đầu: nghiên cứu thị trường, đối thủ, khách hàng, kênh phân phối, mô hình kinh doanh, thương hiệu, dự phóng tài chính, thí nghiệm kiểm chứng. Lưu checkpoint để làm tiếp | 🤖 tự động |
-| [`product-competitors`](skills/product-competitors/SKILL.md) | Phân tích đối thủ sâu bằng dữ liệu web thật: sản phẩm, giá, cảm nhận khách hàng, GTM, tín hiệu tăng trưởng. Ra battle card, bảng giá, ma trận tính năng | 🤖 tự động |
-| [`wayfinder`](skills/wayfinder/SKILL.md) | Lên kế hoạch cho một khối việc quá lớn so với một phiên agent: vẽ "bản đồ" các ticket quyết định trên issue tracker rồi giải từng cái đến khi rõ đường | 🙋 tay |
+| [`product-design`](skills/product-design/SKILL.md) | Thiết kế và thẩm định một ý tưởng sản phẩm từ đầu: nghiên cứu thị trường, đối thủ, khách hàng, kênh phân phối, mô hình kinh doanh, thương hiệu, dự phóng tài chính, thí nghiệm kiểm chứng. Lưu checkpoint để làm tiếp | 💬 tự hiểu |
+| [`product-competitors`](skills/product-competitors/SKILL.md) | Phân tích đối thủ sâu bằng dữ liệu web thật: sản phẩm, giá, cảm nhận khách hàng, GTM, tín hiệu tăng trưởng. Ra battle card, bảng giá, ma trận tính năng | 💬 tự hiểu |
+| [`wayfinder`](skills/wayfinder/SKILL.md) | Lên kế hoạch cho một khối việc quá lớn so với một phiên agent: vẽ "bản đồ" các ticket quyết định trên issue tracker rồi giải từng cái đến khi rõ đường | ⌨️ gõ lệnh |
 
 ### 🎨 Figma — sắp xếp file Figma
 
-| Skill | Dùng để | Gọi |
+| Skill | Dùng để | Cách chạy |
 | --- | --- | --- |
-| [`ds-page-manager`](skills/ds-page-manager/SKILL.md) | Sắp xếp page trong file **Design System** theo Category (FOUNDATION, ACTIONS, DATA ENTRY…) | 🤖 tự động |
-| [`snowflake-page-manager`](skills/snowflake-page-manager/SKILL.md) | Sắp xếp page trong file **Snowflake** theo BASE / COMPONENT / SCREEN | 🤖 tự động |
-| [`handoff-page-manager`](skills/handoff-page-manager/SKILL.md) | Sắp xếp page trong file **Handoff** theo CHANGE LOG / USER FLOW / UI GUIDELINE / DESIGN QA / COVER | 🤖 tự động |
+| [`ds-page-manager`](skills/ds-page-manager/SKILL.md) | Sắp xếp page trong file **Design System** theo Category (FOUNDATION, ACTIONS, DATA ENTRY…) | 💬 tự hiểu |
+| [`snowflake-page-manager`](skills/snowflake-page-manager/SKILL.md) | Sắp xếp page trong file **Snowflake** theo BASE / COMPONENT / SCREEN | 💬 tự hiểu |
+| [`handoff-page-manager`](skills/handoff-page-manager/SKILL.md) | Sắp xếp page trong file **Handoff** theo CHANGE LOG / USER FLOW / UI GUIDELINE / DESIGN QA / COVER | 💬 tự hiểu |
 
 ### 📝 Doc — chốt ý tưởng thành tài liệu
 
-| Skill | Dùng để | Gọi |
+| Skill | Dùng để | Cách chạy |
 | --- | --- | --- |
-| [`grill-me`](skills/grill-me/SKILL.md) | Claude vặn hỏi bạn liên tục về một kế hoạch/ý tưởng, từng vòng câu hỏi có đề xuất sẵn, đến khi hai bên hiểu giống nhau | 🤖 tự động |
-| [`grill-with-docs`](skills/grill-with-docs/SKILL.md) | Như `grill-me`, đồng thời ghi tài liệu ngay trong lúc hỏi: thuật ngữ vào `GLOSSARY.md`, quyết định khó đảo ngược vào ADR (`docs/adr/`) | 🤖 tự động |
-| [`to-spec`](skills/to-spec/SKILL.md) | Tổng hợp cuộc trò chuyện hiện tại thành một spec và đăng lên issue tracker (không phỏng vấn thêm) | 🙋 tay |
-| [`to-tickets`](skills/to-tickets/SKILL.md) | Chia spec/kế hoạch thành các ticket lát dọc (tracer bullet), mỗi ticket ghi rõ bị chặn bởi ticket nào | 🙋 tay |
-| [`triage`](skills/triage/SKILL.md) | Đưa issue và PR bên ngoài qua các trạng thái triage: phân loại, xác minh, hỏi thêm nếu cần, viết brief sẵn cho agent | 🙋 tay |
+| [`grill-me`](skills/grill-me/SKILL.md) | Claude vặn hỏi bạn liên tục về một kế hoạch/ý tưởng, từng vòng câu hỏi có đề xuất sẵn, đến khi hai bên hiểu giống nhau | 💬 tự hiểu |
+| [`grill-with-docs`](skills/grill-with-docs/SKILL.md) | Như `grill-me`, đồng thời ghi tài liệu ngay trong lúc hỏi: thuật ngữ vào `GLOSSARY.md`, quyết định khó đảo ngược vào ADR (`docs/adr/`) | 💬 tự hiểu |
+| [`to-spec`](skills/to-spec/SKILL.md) | Tổng hợp cuộc trò chuyện hiện tại thành một spec và đăng lên issue tracker (không phỏng vấn thêm) | ⌨️ gõ lệnh |
+| [`to-tickets`](skills/to-tickets/SKILL.md) | Chia spec/kế hoạch thành các ticket lát dọc (tracer bullet), mỗi ticket ghi rõ bị chặn bởi ticket nào | ⌨️ gõ lệnh |
+| [`triage`](skills/triage/SKILL.md) | Đưa issue và PR bên ngoài qua các trạng thái triage: phân loại, xác minh, hỏi thêm nếu cần, viết brief sẵn cho agent | ⌨️ gõ lệnh |
 
 ### 💻 Coding — viết và review code
 
-| Skill | Dùng để | Gọi |
+| Skill | Dùng để | Cách chạy |
 | --- | --- | --- |
-| [`implement`](skills/implement/SKILL.md) | Làm một phần việc theo spec/ticket bằng TDD, chạy typecheck và test, commit rồi tự `code-review` mọi commit trong phiên | 🙋 tay |
-| [`implement-spec`](skills/implement-spec/SKILL.md) | Làm trọn một spec đã có ticket: chạy nhiều subagent song song theo đồ thị ticket, gộp về một nhánh tích hợp, review cuối | 🙋 tay |
-| [`code-review`](skills/code-review/SKILL.md) | Review thay đổi từ một mốc (commit, nhánh, tag) theo hai trục song song: **Standards** (đúng chuẩn code của repo?) và **Spec** (đúng điều issue/spec yêu cầu?) | 🤖 tự động |
-| [`codebase-design`](skills/codebase-design/SKILL.md) | Bộ từ vựng thiết kế "deep module": interface, seam, adapter, depth… Dùng khi thiết kế/cải thiện interface của một module, làm code dễ test và dễ cho AI đọc | 🤖 tự động |
-| [`improve-codebase-architecture`](skills/improve-codebase-architecture/SKILL.md) | Quét codebase tìm chỗ nên "làm sâu" module, xuất báo cáo HTML trực quan, rồi cùng bạn đào sâu phương án bạn chọn | 🙋 tay |
-| [`research`](skills/research/SKILL.md) | Giao một agent nền nghiên cứu câu hỏi từ nguồn gốc (tài liệu chính thức, mã nguồn, spec), ghi kết quả thành file Markdown trong repo, có trích nguồn | 🤖 tự động |
-| [`prototype`](skills/prototype/SKILL.md) | Dựng prototype dùng xong bỏ để trả lời câu hỏi thiết kế: file HTML bấm thử logic/state, hoặc vài biến thể UI khác hẳn nhau chuyển bằng `?variant=` | 🤖 tự động |
-| [`pr`](skills/pr/SKILL.md) | Viết mô tả PR: tóm tắt, bằng chứng, rủi ro khi merge, phạm vi ảnh hưởng | 🤖 tự động |
+| [`implement`](skills/implement/SKILL.md) | Làm một phần việc theo spec/ticket bằng TDD, chạy typecheck và test, commit rồi tự `code-review` mọi commit trong phiên | ⌨️ gõ lệnh |
+| [`implement-spec`](skills/implement-spec/SKILL.md) | Làm trọn một spec đã có ticket: chạy nhiều subagent song song theo đồ thị ticket, gộp về một nhánh tích hợp, review cuối | ⌨️ gõ lệnh |
+| [`code-review`](skills/code-review/SKILL.md) | Review thay đổi từ một mốc (commit, nhánh, tag) theo hai trục song song: **Standards** (đúng chuẩn code của repo?) và **Spec** (đúng điều issue/spec yêu cầu?) | 💬 tự hiểu |
+| [`codebase-design`](skills/codebase-design/SKILL.md) | Bộ từ vựng thiết kế "deep module": interface, seam, adapter, depth… Dùng khi thiết kế/cải thiện interface của một module, làm code dễ test và dễ cho AI đọc | 💬 tự hiểu |
+| [`improve-codebase-architecture`](skills/improve-codebase-architecture/SKILL.md) | Quét codebase tìm chỗ nên "làm sâu" module, xuất báo cáo HTML trực quan, rồi cùng bạn đào sâu phương án bạn chọn | ⌨️ gõ lệnh |
+| [`research`](skills/research/SKILL.md) | Giao một agent nền nghiên cứu câu hỏi từ nguồn gốc (tài liệu chính thức, mã nguồn, spec), ghi kết quả thành file Markdown trong repo, có trích nguồn | 💬 tự hiểu |
+| [`prototype`](skills/prototype/SKILL.md) | Dựng prototype dùng xong bỏ để trả lời câu hỏi thiết kế: file HTML bấm thử logic/state, hoặc vài biến thể UI khác hẳn nhau chuyển bằng `?variant=` | 💬 tự hiểu |
+| [`pr`](skills/pr/SKILL.md) | Viết mô tả PR: tóm tắt, bằng chứng, rủi ro khi merge, phạm vi ảnh hưởng | 💬 tự hiểu |
 
 ### 🤖 Agent — cải thiện cách agent làm việc
 
-| Skill | Dùng để | Gọi |
+| Skill | Dùng để | Cách chạy |
 | --- | --- | --- |
-| [`retro`](skills/retro/SKILL.md) | Retrospective một phiên code: tìm chỗ cải thiện môi trường của agent (điều hướng file, check tự động, chuẩn code, `CLAUDE.md`, tool…) | 🙋 tay |
-| [`wizard`](skills/wizard/SKILL.md) | Sinh một script bash tương tác dẫn người làm từng bước mà chỉ người làm được (tạo credential, CI secret, bấm dashboard bên thứ ba, migration một lần) | 🤖 tự động |
-| [`writing-for-agents`](skills/writing-for-agents/SKILL.md) | Cách viết tài liệu cho agent đọc: skill, `CLAUDE.md`, `AGENTS.md` | 🤖 tự động |
-| [`doctor-audit`](skills/doctor-audit/SKILL.md) | Khám bộ skill này: đồng bộ skill dịch với bản mới nhất của repo gốc (chỉ dịch phần thay đổi), test, đề xuất lược bớt và cải thiện từng skill. Chạy trong bản clone của repo builder-skills | 🙋 tay |
+| [`retro`](skills/retro/SKILL.md) | Retrospective một phiên code: tìm chỗ cải thiện môi trường của agent (điều hướng file, check tự động, chuẩn code, `CLAUDE.md`, tool…) | ⌨️ gõ lệnh |
+| [`wizard`](skills/wizard/SKILL.md) | Sinh một script bash tương tác dẫn người làm từng bước mà chỉ người làm được (tạo credential, CI secret, bấm dashboard bên thứ ba, migration một lần) | 💬 tự hiểu |
+| [`writing-for-agents`](skills/writing-for-agents/SKILL.md) | Cách viết tài liệu cho agent đọc: skill, `CLAUDE.md`, `AGENTS.md` | 💬 tự hiểu |
+| [`doctor-audit`](skills/doctor-audit/SKILL.md) | Khám bộ skill này: đồng bộ skill dịch với bản mới nhất của repo gốc (chỉ dịch phần thay đổi), test, đề xuất lược bớt và cải thiện từng skill. Chạy trong bản clone của repo builder-skills | ⌨️ gõ lệnh |
 
 ### Luồng sử dụng
 
