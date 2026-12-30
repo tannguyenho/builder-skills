@@ -192,7 +192,7 @@ KIỂM TRA TRƯỚC → PHỎNG VẤN ĐẦU VÀO → BRAINSTORM → NGHIÊN C�
 
 #### `product-competitors` — phân tích đối thủ
 
-Nói *"đối thủ của mình là ai"*, *"so sánh giá các tool quản lý spa"*, *"làm battle card với X"*. Chạy độc lập, không cần `product-design` trước (có thì dùng lại kết quả). Skill nghiên cứu theo 3 đợt (hồ sơ & giá → cảm nhận khách hàng trên review/diễn đàn → GTM & tín hiệu tăng trưởng), rồi ra: bảng giá, ma trận tính năng, battle card cho từng đối thủ, bản đồ điểm yếu chiến lược. Độ sâu có 3 mức: nói "nhanh"/"sơ bộ" hoặc "kỹ"/"chuyên sâu".
+Nói *"đối thủ của mình là ai"*, *"so sánh giá các tool quản lý spa"*, *"làm battle card với X"*. Chạy độc lập, không cần `product-design` trước (có thì dùng lại kết quả). Skill nghiên cứu theo 3 đợt (hồ sơ & giá → cảm nhận khách hàng trên review/diễn đàn → GTM & tín hiệu tăng trưởng), rồi ra: bảng giá, ma trận tính năng, battle card cho từng đối thủ, báo cáo tổng hợp (cơ hội, rủi ro, chỗ thiếu dữ liệu). Độ sâu có 3 mức: nói "nhanh"/"sơ bộ" hoặc "kỹ"/"chuyên sâu".
 
 #### `wayfinder` — tìm đường cho khối việc lớn
 
