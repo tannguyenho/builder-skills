@@ -1,6 +1,6 @@
 # Tổng hợp & Battle Card
 
-Sau khi TẤT CẢ các đợt hoàn thành (6 agent), tổng hợp các phát hiện thô thành sản phẩm hoàn chỉnh. Bước này tạo ra giá trị phân tích thật — nó nối các điểm giữa các nguồn dữ liệu để làm lộ ra những cơ hội mà từng mảnh nghiên cứu riêng lẻ không tự cho thấy được.
+Sau khi TẤT CẢ các đợt hoàn thành (mọi agent của mức đã chọn), tổng hợp các phát hiện thô thành các file bàn giao hoàn chỉnh. Bước này tạo ra giá trị phân tích thật — nó nối các điểm giữa các nguồn dữ liệu để làm lộ ra những cơ hội mà từng mảnh nghiên cứu riêng lẻ không tự cho thấy được.
 
 ## Quy trình tổng hợp
 
@@ -24,7 +24,7 @@ Sau khi TẤT CẢ các đợt hoàn thành (6 agent), tổng hợp các phát h
 
 ### Chấm độ tin cậy
 
-Chấm cho mọi nhận định lớn:
+Chấm cho mọi khẳng định lớn:
 - **Cao:** Nhiều nguồn Tier 1/2 khớp nhau, dữ liệu gần đây
 - **Trung bình:** Có bằng chứng nhưng còn khoảng trống, hoặc các nguồn lệch nhau một phần
 - **Thấp:** Ít dữ liệu, chủ yếu là suy ra, hoặc dữ liệu cũ hơn 12 tháng
@@ -99,6 +99,9 @@ Mục này là bắt buộc — phân tích cạnh tranh nào cũng có điểm 
 ## Yellow Flags
 - {flag 1 — những điều cần theo dõi}
 - {flag 2}
+
+## Nguồn
+- {các nguồn chính được dùng trong báo cáo, kèm bậc Tier}
 ```
 
 ---
@@ -107,6 +110,7 @@ Mục này là bắt buộc — phân tích cạnh tranh nào cũng có điểm 
 
 ```markdown
 # Ma trận tính năng cạnh tranh: {market}
+*Skill: product-competitors | Ngày tạo: {date}*
 
 ## So sánh tính năng
 | Tính năng | {Sản phẩm của bạn} | {Đối thủ 1} | {Đối thủ 2} | {Đối thủ 3} | {Đối thủ 4} |
@@ -126,6 +130,15 @@ Dựa trên ma trận, các hướng tạo khác biệt rõ ràng nhất:
 1. {cơ hội — xây gì và vì sao}
 2. {cơ hội}
 3. {cơ hội}
+
+## Red Flags
+- {flag — hoặc "Không phát hiện flag nào"}
+
+## Yellow Flags
+- {flag — hoặc "Không phát hiện flag nào"}
+
+## Nguồn
+- {nguồn cho các đánh giá tính năng, kèm bậc Tier}
 ```
 
 ---
@@ -134,6 +147,7 @@ Dựa trên ma trận, các hướng tạo khác biệt rõ ràng nhất:
 
 ```markdown
 # Bức tranh giá: {market}
+*Skill: product-competitors | Ngày tạo: {date}*
 
 ## Tổng quan giá thị trường
 - **Value metric phổ biến nhất:** {đa số tính tiền theo cái gì}
@@ -175,19 +189,28 @@ Dựa trên ma trận, các hướng tạo khác biệt rõ ràng nhất:
 - **Nếu cạnh tranh bằng giá:** {chiến lược}
 - **Nếu cạnh tranh bằng giá trị:** {chiến lược}
 - **Nếu cạnh tranh bằng mô hình:** {cách định giá khác mà chưa đối thủ nào dùng}
+
+## Red Flags
+- {flag — hoặc "Không phát hiện flag nào"}
+
+## Yellow Flags
+- {flag — hoặc "Không phát hiện flag nào"}
+
+## Nguồn
+- {trang giá và nguồn khác, kèm ngày truy cập}
 ```
 
 ---
 
 ## Kiểm chứng sau tổng hợp
 
-Sau khi viết xong mọi sản phẩm và battle card, chạy quy trình Agent Kiểm chứng. Xem toàn bộ quy trình ở `references/verification-agent.md`. Bước kiểm chứng rà soát mọi sản phẩm để tìm nhận định không gắn nhãn, mâu thuẫn nội bộ, độ nhất quán của mức tin cậy, và độ ăn khớp riêng của product-competitors (battle card nhất quán với báo cáo, ma trận khớp với hồ sơ, bức tranh giá nhất quán với hồ sơ, cơ hội/rủi ro truy được nguồn gốc giữa các sản phẩm).
+Sau khi viết xong mọi file bàn giao và battle card, chạy quy trình Agent Kiểm chứng. Xem toàn bộ quy trình ở `references/verification-agent.md`. Bước kiểm chứng rà soát mọi file bàn giao để tìm khẳng định không gắn nhãn, mâu thuẫn nội bộ, độ nhất quán của mức tin cậy, và độ ăn khớp riêng của product-competitors (battle card nhất quán với báo cáo, ma trận khớp với hồ sơ, bức tranh giá nhất quán với hồ sơ, cơ hội/rủi ro truy được nguồn gốc giữa các file bàn giao).
 
 ---
 
 ## File đầu ra: battle-cards/{competitor-name}.md
 
-Mỗi đối thủ một battle card. Giữ mỗi card trong MỘT trang — đây là công cụ tra cứu dùng nhanh, không phải tài liệu nghiên cứu sâu.
+Mỗi đối thủ một battle card. Giữ mỗi card trong MỘT trang — đây là công cụ tra cứu dùng nhanh, không phải tài liệu nghiên cứu sâu. Vì vậy battle card được miễn header chuẩn và các mục Red Flags, Yellow Flags, Nguồn; ghi nguồn ngay cạnh từng bằng chứng.
 
 ```markdown
 # Battle Card: {Tên đối thủ}

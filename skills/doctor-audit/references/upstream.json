@@ -173,7 +173,10 @@
       ],
       "adaptations": [
         "Bỏ CREDITS.md và metadata.credits (trỏ tới show-me).",
-        "Thêm quy tắc ngôn ngữ (mục 'Các mục'): body PR viết tiếng Việt, giữ heading của mẫu, dùng từ tiếng Anh khi chính xác hơn hoặc là thuật ngữ chuyên ngành. Quyết định của user ở audit 2026-11-06, mục 4."
+        "Thêm quy tắc ngôn ngữ (mục 'Các mục'): body PR viết tiếng Việt, giữ heading của mẫu, dùng từ tiếng Anh khi chính xác hơn hoặc là thuật ngữ chuyên ngành. Quyết định của user ở audit 2026-11-06, mục 4.",
+        "Audit 2026-11-06, mục 1: thêm mục 'Cách làm' (lấy diff từ nhánh gốc, bằng chứng thật hoặc ghi 'Chưa có bằng chứng', chỉ chạy gh pr create/edit khi user yêu cầu, đọc GLOSSARY.md).",
+        "Audit 2026-11-06, mục 2: tiêu chí chọn hình là 'để reviewer hiểu thay đổi và rủi ro' (bản gốc sót câu từ skill show-me).",
+        "Audit 2026-11-06, mục 3: Phạm vi ảnh hưởng dùng thang hẹp / vừa / rộng."
       ]
     },
     "retro": {
@@ -207,7 +210,8 @@
       "adaptations": [
         "Đổi tên từ startup-design; không nhắc startup-pitch/startup-positioning.",
         "Ngôn ngữ đầu ra mặc định tiếng Việt (gốc: tiếng Anh).",
-        "Nhãn [Data]/[Estimate]/[Assumption]/… và GO/NO-GO giữ tiếng Anh."
+        "Nhãn [Data]/[Estimate]/[Assumption]/… và GO/NO-GO giữ tiếng Anh.",
+        "Thuật ngữ thống nhất với product-competitors: nhãn DATA GAP (thay KHOẢNG TRỐNG DỮ LIỆU), Red Flags/Yellow Flags (thay Cờ đỏ/Cờ vàng, kể cả footer trong output-guidelines.md và cột bảng benchmark), 'Không phát hiện flag nào', 'file bàn giao'; [Opinion] mô tả là 'đánh giá phân tích'. Audit 2026-11-06, mục 6."
       ]
     },
     "product-competitors": {
@@ -218,7 +222,20 @@
       "adaptations": [
         "Đổi tên từ startup-competitors; startup-design → product-design.",
         "Ngôn ngữ đầu ra mặc định tiếng Việt (gốc: tiếng Anh).",
-        "research-wave-2-sentiment-mining.md và research-wave-3-gtm-signals.md, mục 'TUỲ CHỌN — Gói dữ liệu mạng xã hội': bỏ tên công cụ TweetClaw, mở rộng từ X/Twitter sang mọi mạng xã hội (Facebook, TikTok, Threads, diễn đàn); giữ nguyên các rào an toàn. Quyết định của user ở audit 2026-11-06, mục 18b."
+        "research-wave-2-sentiment-mining.md và research-wave-3-gtm-signals.md, mục 'TUỲ CHỌN — Gói dữ liệu mạng xã hội': bỏ tên công cụ TweetClaw, mở rộng từ X/Twitter sang mọi mạng xã hội (Facebook, TikTok, Threads, diễn đàn); giữ nguyên các rào an toàn. Quyết định của user ở audit 2026-11-06, mục 18b.",
+        "SKILL.md § 'Các file đầu ra': chỉ giữ tên file + quy tắc header/Flags/Nguồn, nội dung theo mẫu trong research-synthesis.md; thêm header, Red/Yellow Flags, Nguồn vào mẫu competitive-matrix, pricing-landscape (và Nguồn vào competitors-report); battle card được miễn; bỏ lời hứa 'bản đồ điểm yếu chiến lược'. Audit 2026-11-06, mục 5.",
+        "Thuật ngữ thống nhất với product-design: DATA GAP, Red Flags/Yellow Flags, 'Gắn cờ', 'khẳng định', 'file bàn giao'. Audit 2026-11-06, mục 6.",
+        "verification-agent.md: ngưỡng dữ liệu cũ 12 tháng (gốc ghi 18, lệch với phần còn lại). Audit 2026-11-06, mục 7.",
+        "research-scaling.md: chỉ dẫn agent gộp ở mức Light (dùng cả hai mẫu, ghi cả hai file thô) và agent A3/B3/C3 ở mức Deep (mẫu dựng từ A1/B2/C2, file thô adjacent-profiles/social-sentiment/tech-stack); research-synthesis.md: '(6 agent)' → 'mọi agent của mức đã chọn'. Audit 2026-11-06, mục 8.",
+        "research-principles.md: số vòng tìm theo mức độ sâu trong research-scaling.md, mỗi vòng ≥2 lượt (gốc: tối thiểu 5-8 lượt, 4 vòng). Audit 2026-11-06, mục 9.",
+        "SKILL.md § 'Nhận biết môi trường': khi giao cho agent phải kèm đường dẫn tuyệt đối tới research-principles.md, honesty-protocol.md và {project-name}/raw/. Audit 2026-11-06, mục 10.",
+        "research-principles.md: thêm mục 'Thị trường không nói tiếng Anh' (truy vấn tiếng địa phương, nguồn địa phương, giá theo tiền tệ gốc, DATA GAP). Audit 2026-11-06, mục 11.",
+        "SKILL.md: thêm 'Giai đoạn 4: Bàn giao' (tóm tắt ≤5 dòng, liệt kê file, đánh dấu PROGRESS.md hoàn tất). Audit 2026-11-06, mục 12.",
+        "verification-agent.md: định nghĩa Critical/Warning/Info; kiểm tra 4 chỉ đòi mục Chỗ thiếu dữ liệu ở competitors-report.md; kiểm tra 5 miễn battle card. Audit 2026-11-06, mục 5 và 13.",
+        "SKILL.md § Giai đoạn 1.5: user đã chọn mức (nhanh/kỹ…) thì báo mức và bắt đầu luôn, không chờ. Audit 2026-11-06, mục 14.",
+        "research-wave-2/3: '{danh sách từ Đợt A}' → '{danh sách đối thủ từ Đợt 1}'. Audit 2026-11-06, mục 15.",
+        "description: bỏ các câu kích hoạt tiếng Anh trùng nghĩa (pricing comparison, competitor pricing, market players, competitive intelligence, who else is in this space, competitive moat). Audit 2026-11-06, mục 16.",
+        "SKILL.md § 'Quy tắc trung thực': rút còn 2 dòng trỏ tới references/honesty-protocol.md. Audit 2026-11-06, mục 17."
       ]
     }
   }

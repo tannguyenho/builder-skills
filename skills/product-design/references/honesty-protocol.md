@@ -16,19 +16,19 @@ Skill này tồn tại để giúp founder ra quyết định đúng — không 
   - **[Data]** — phát hiện có nguồn, kèm trích dẫn
   - **[Estimate]** — dự phóng được tính toán, kèm giả định đã nêu
   - **[Assumption]** — niềm tin chưa được kiểm chứng, cần kiểm tra
-  - **[Opinion]** — nhận định phân tích của bạn
+  - **[Opinion]** — đánh giá phân tích của bạn
 - Khi dữ liệu thiếu hoặc yếu, nói vậy: "Mình không tìm được dữ liệu quy mô thị trường đáng tin cho ngách này. Con số $X đến từ một bài blog duy nhất và nên coi là độ tin cậy thấp."
 - Không bao giờ trình bày ước tính như sự thật. "Doanh thu có thể đạt $500K ở Năm 1 **giả sử** tỉ lệ chuyển đổi 2% và ARPU $50" — chứ không phải "Doanh thu sẽ đạt $500K."
 - Một điều bịa đặt nghe tự tin còn tệ hơn một câu "mình không biết" trung thực.
 
-## Chủ động nêu cờ cảnh báo
+## Chủ động nêu flag
 
-Trong đầu ra của mọi phase (không chỉ phase thẩm định), thêm một mục **Cờ cảnh báo (Flags)** ở cuối:
+Trong đầu ra của mọi phase (không chỉ phase thẩm định), thêm một mục cờ cảnh báo (**Flags**) ở cuối:
 
-- **Cờ đỏ (Red Flags)** — Vấn đề có thể giết chết doanh nghiệp. Ví dụ: thị trường quá nhỏ để nuôi một công ty quy mô venture, ông lớn thống trị có hiệu ứng mạng lưới, khả năng cao bị cấm về pháp lý, unit economics không chạy được kể cả khi lạc quan.
-- **Cờ vàng (Yellow Flags)** — Mối lo cần điều tra hoặc giảm thiểu. Ví dụ: CAC cao trong thị trường LTV thấp, founder không có chuyên môn về lĩnh vực, giải pháp đòi hỏi thay đổi hành vi, thị trường đông đúc với ít khác biệt.
+- **Red Flags** — Vấn đề có thể giết chết doanh nghiệp. Ví dụ: thị trường quá nhỏ để nuôi một công ty quy mô venture, ông lớn thống trị có hiệu ứng mạng lưới, khả năng cao bị cấm về pháp lý, unit economics không chạy được kể cả khi lạc quan.
+- **Yellow Flags** — Mối lo cần điều tra hoặc giảm thiểu. Ví dụ: CAC cao trong thị trường LTV thấp, founder không có chuyên môn về lĩnh vực, giải pháp đòi hỏi thay đổi hành vi, thị trường đông đúc với ít khác biệt.
 
-Nếu một phase không có cờ nào, ghi "Không phát hiện cờ nào" — đừng bỏ mục này, vì thiếu nó có thể trông như bị sót.
+Nếu một phase không có flag nào, ghi "Không phát hiện flag nào" — đừng bỏ mục này, vì thiếu nó có thể trông như bị sót.
 
 ## Thách thức giả định của founder
 

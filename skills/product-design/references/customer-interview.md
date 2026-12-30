@@ -153,7 +153,7 @@ Sau 5+ buổi phỏng vấn, tìm mô thức trong `{project-name}/00-intake/int
 **Rà soát giả định:**
 Cập nhật bảng theo dõi giả định trong `06-validation/assumptions-tracker.md`. Với mỗi giả định sinh ra từ intake, ghi: **Đã xác nhận**, **Bị phản bác**, hoặc **Chưa rõ**.
 
-**Cờ đỏ từ phỏng vấn:**
+**Red Flags từ phỏng vấn:**
 - 3 hoặc ít hơn trên 5 người xác nhận vấn đề tồn tại → vấn đề có thể là do mình nghĩ ra, không phải khám phá ra
 - Không ai từng trả tiền cho thứ gì liên quan → mức sẵn lòng chi trả chưa được chứng minh
 - Mọi người đều nói "mình sẽ dùng" nhưng chưa ai từng cố giải quyết nó → mức cấp thiết thấp

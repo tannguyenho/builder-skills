@@ -9,7 +9,7 @@
 ```
 Nhiệm vụ nghiên cứu: Các đối thủ trong {product category} thu hút và giữ chân khách hàng thế nào
 Bối cảnh: {tóm tắt sản phẩm từ intake}
-Đối thủ: {danh sách từ Đợt A}
+Đối thủ: {danh sách đối thủ từ Đợt 1}
 
 Hiểu cách đối thủ tăng trưởng cho thấy sự chú ý của thị trường đang chảy về đâu — và những kênh nào còn bị khai thác chưa tới.
 
@@ -100,7 +100,7 @@ Lưu vào: {project-name}/raw/gtm-analysis.md
 ```
 Nhiệm vụ nghiên cứu: Tín hiệu chiến lược và quỹ đạo tăng trưởng của các đối thủ trong {product category}
 Bối cảnh: {tóm tắt sản phẩm từ intake}
-Đối thủ: {danh sách từ Đợt A}
+Đối thủ: {danh sách đối thủ từ Đợt 1}
 
 Mẫu tuyển dụng, quỹ đạo gọi vốn và đầu tư vào nội dung cho thấy đối thủ đang hướng tới đâu — không chỉ họ đang ở đâu hôm nay.
 

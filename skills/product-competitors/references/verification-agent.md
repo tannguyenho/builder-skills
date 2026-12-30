@@ -1,52 +1,52 @@
 # Quy trình Agent Kiểm chứng (Verification Agent Protocol)
 
-Sau khi tổng hợp xong, tạo một **Agent Kiểm chứng (V1)** để rà soát mọi sản phẩm về độ nhất quán, độ chính xác và độ đầy đủ. Bước này bắt được những vấn đề mà từng agent riêng lẻ và bước tổng hợp có thể bỏ sót.
+Sau khi tổng hợp xong, tạo một **Agent Kiểm chứng (V1)** để rà soát mọi file bàn giao về độ nhất quán, độ chính xác và độ đầy đủ. Bước này bắt được những vấn đề mà từng agent riêng lẻ và bước tổng hợp có thể bỏ sót.
 
 ## Khi nào chạy
 
-- Sau khi tổng hợp xong và mọi file sản phẩm đã được ghi
+- Sau khi tổng hợp xong và mọi file bàn giao đã được viết
 - Trước khi trình bày đầu ra cuối cùng cho user
 - Dùng một agent: **V1: Kiểm chứng (Verification)**
 
 ## Nhiệm vụ của agent
 
-Agent V1 đọc TẤT CẢ file sản phẩm (không phải file thô) và đối chiếu chúng với các quy tắc bên dưới. Agent tạo ra file `verification-report.md` trong thư mục project.
+Agent V1 đọc TẤT CẢ file bàn giao (không phải file thô) và đối chiếu với các quy tắc bên dưới. Nó tạo ra `verification-report.md` trong thư mục dự án.
 
 ## Kiểm tra chung
 
-Áp dụng cho mọi skill nghiên cứu sản phẩm trong plugin:
+Áp dụng cho mọi skill trong plugin:
 
-### 1. Nhận định không có nguồn
-Mọi nhận định định lượng phải có nhãn dữ liệu: **[Data]**, **[Estimate]**, **[Assumption]**, hoặc **[Opinion]**. Đánh dấu mọi con số, tỷ lệ phần trăm hay khẳng định về dữ kiện không có nhãn.
+### 1. Khẳng định không có nguồn
+Mọi khẳng định định lượng phải có nhãn dữ liệu: **[Data]**, **[Estimate]**, **[Assumption]**, hoặc **[Opinion]**. Gắn cờ mọi con số, tỉ lệ phần trăm, hay khẳng định sự kiện không có nhãn.
 
 ### 2. Mâu thuẫn nội bộ
-Đối chiếu chéo con số và phát biểu giữa các file sản phẩm. Đánh dấu khi:
+Đối chiếu chéo con số và phát biểu giữa các file bàn giao. Gắn cờ khi:
 - Cùng một chỉ số xuất hiện với giá trị khác nhau ở hai file
-- Một nhận định ở file này mâu thuẫn với một nhận định ở file khác
-- Mức tin cậy không khớp nhau (vd "Độ tin cậy Cao" ở một file, trong khi dữ liệu khác ở file khác cho thấy chỉ nên là Trung bình)
+- Một khẳng định ở file này mâu thuẫn với khẳng định ở file khác
+- Mức độ tin cậy không khớp (vd "Độ tin cậy cao" ở một file, trong khi dữ liệu khác ở file khác cho thấy chỉ là Trung bình)
 
-### 3. Độ nhất quán của mức tin cậy
-Xác minh mức tin cậy khớp với bằng chứng:
-- Một nhận định chỉ có một nguồn Tier 3 không thể được chấm **Cao**
-- Một nhận định có nhiều nguồn Tier 1 không nên bị chấm **Thấp**
-- Mọi mục lớn đều phải có mức tin cậy
+### 3. Độ nhất quán của mức độ tin cậy
+Xác minh rằng mức độ tin cậy khớp với bằng chứng:
+- Một khẳng định chỉ có một nguồn Tier 3 không thể được xếp **Cao**
+- Một khẳng định có nhiều nguồn Tier 1 không nên bị xếp **Thấp**
+- Mọi mục chính phải có mức độ tin cậy
 
-### 4. Đã khai báo chỗ thiếu dữ liệu
-Mọi sản phẩm phải có mục Chỗ thiếu dữ liệu. Đánh dấu:
-- File thiếu hẳn mục Chỗ thiếu dữ liệu
-- Mục mà dữ liệu rõ ràng mỏng nhưng không khai báo chỗ thiếu
-- Chỗ thiếu được nêu trong file thô nhưng không được đưa vào sản phẩm tổng hợp
+### 4. Khai báo chỗ thiếu dữ liệu
+`competitors-report.md` phải có mục Chỗ thiếu dữ liệu & Giới hạn nghiên cứu, gom chỗ thiếu của mọi file thô. Gắn cờ:
+- File thiếu hẳn mục này
+- Các mục (ở bất kỳ file bàn giao nào) mà dữ liệu rõ ràng mỏng nhưng không khai báo chỗ thiếu
+- Chỗ thiếu (các dòng `DATA GAP`) được nêu trong file thô nhưng không được đưa vào mục này
 
 ### 5. Có flag
-Mọi sản phẩm phải kết thúc bằng mục Red Flags và Yellow Flags. Đánh dấu:
+Mọi file bàn giao (trừ battle card) phải kết thúc bằng mục Red Flags và Yellow Flags. Gắn cờ:
 - File thiếu các mục này
 - File ghi "Không phát hiện flag nào" trong khi nội dung rõ ràng có rủi ro
 
 ### 6. Dữ liệu cũ
-Đánh dấu mọi điểm dữ liệu cũ hơn 18 tháng mà không được ghi chú là có thể đã lỗi thời.
+Gắn cờ mọi điểm dữ liệu cũ hơn 12 tháng mà không được ghi chú là có thể đã lỗi thời.
 
 ### 7. Trùng nguồn
-Đánh dấu khi cùng một nguồn được dùng làm "đối chiếu độc lập" ở nhiều chỗ. Hai nhận định cùng trích một bài blog thì không có kiểm chứng độc lập.
+Gắn cờ khi cùng một nguồn được dùng làm "xác nhận độc lập" ở nhiều chỗ. Hai khẳng định cùng trích một bài blog thì không có kiểm chứng độc lập.
 
 ## Kiểm tra riêng: product-competitors
 
@@ -67,12 +67,17 @@ Ngoài các kiểm tra chung ở trên, xác minh thêm:
 - Value metric phải nhất quán giữa bức tranh giá và hồ sơ đối thủ
 - Đánh giá chi phí chuyển đổi phải khớp giữa bức tranh giá và battle card
 
-### Độ ăn khớp giữa các sản phẩm
-- Cơ hội chiến lược trong báo cáo phải được hỗ trợ bởi bằng chứng từ ít nhất hai sản phẩm (vd khoảng trống giá + phàn nàn của khách hàng)
+### Độ ăn khớp giữa các file bàn giao
+- Cơ hội chiến lược trong báo cáo phải được hỗ trợ bởi bằng chứng từ ít nhất hai file bàn giao (vd khoảng trống giá + phàn nàn của khách hàng)
 - Rủi ro chiến lược phải truy được về dữ liệu cụ thể của đối thủ
 - Đánh giá moat phải nhắc tới đối thủ và bằng chứng cụ thể
 
 ## Đầu ra: verification-report.md
+
+Phân loại vấn đề:
+- **Critical (nghiêm trọng):** cùng một số liệu lệch nhau giữa hai file; khẳng định trong Tóm tắt điều hành hoặc Cơ hội chiến lược không có nhãn dữ liệu hoặc nguồn; cơ hội chiến lược không truy được về bằng chứng.
+- **Warning (cảnh báo):** mọi vi phạm khác của các kiểm tra ở trên.
+- **Info (thông tin):** cải thiện nhỏ, không vi phạm kiểm tra nào.
 
 ```markdown
 # Báo cáo kiểm chứng: {project-name}
@@ -107,13 +112,13 @@ Cải thiện nhỏ và quan sát.
 - {quan sát}
 
 ## Checklist kiểm chứng
-- [ ] Mọi nhận định định lượng đã gắn nhãn
+- [ ] Mọi khẳng định định lượng đều có nhãn
 - [ ] Không phát hiện mâu thuẫn nội bộ
 - [ ] Mức tin cậy nhất quán với bằng chứng
-- [ ] Mọi sản phẩm đã khai báo chỗ thiếu dữ liệu
-- [ ] Mọi sản phẩm có Red/Yellow Flags
-- [ ] Không có dữ liệu cũ chưa được đánh dấu
-- [ ] Không có đối chiếu giả do trùng nguồn
+- [ ] competitors-report.md có mục Chỗ thiếu dữ liệu, gom đủ từ file thô
+- [ ] Mọi file bàn giao (trừ battle card) đều có Red Flags/Yellow Flags
+- [ ] Không có dữ liệu cũ chưa được ghi chú
+- [ ] Không có xác nhận giả do trùng nguồn
 - [ ] Battle card nhất quán với báo cáo (riêng skill)
 - [ ] Ma trận khớp với hồ sơ (riêng skill)
 - [ ] Bức tranh giá nhất quán với hồ sơ (riêng skill)

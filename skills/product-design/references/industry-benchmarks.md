@@ -4,7 +4,7 @@ Dùng các số này làm mốc tham chiếu khi đánh giá dự phóng tài ch
 
 ## SaaS (B2B)
 
-| Chỉ số | Khoảng lành mạnh | Cờ đỏ |
+| Chỉ số | Khoảng lành mạnh | Red Flag |
 |--------|--------------|----------|
 | Churn hằng tháng | 2-5% (SMB), <1% (Enterprise) | >7% mỗi tháng |
 | Tỉ lệ LTV/CAC | 3:1 hoặc cao hơn | <1.5:1 |
@@ -18,7 +18,7 @@ Dùng các số này làm mốc tham chiếu khi đánh giá dự phóng tài ch
 
 ## SaaS (B2C / Prosumer)
 
-| Chỉ số | Khoảng lành mạnh | Cờ đỏ |
+| Chỉ số | Khoảng lành mạnh | Red Flag |
 |--------|--------------|----------|
 | Churn hằng tháng | 3-7% | >10% |
 | ARPU | $10-$50/tháng | <$5 mà không có tăng trưởng lan truyền (viral) |
@@ -27,7 +27,7 @@ Dùng các số này làm mốc tham chiếu khi đánh giá dự phóng tài ch
 
 ## Marketplace / Nền tảng
 
-| Chỉ số | Khoảng lành mạnh | Cờ đỏ |
+| Chỉ số | Khoảng lành mạnh | Red Flag |
 |--------|--------------|----------|
 | Take rate | 10-25% | <5% (khó duy trì), >30% (bên cung sẽ bỏ đi) |
 | Churn bên cung | <5% mỗi tháng | >10% |
@@ -37,7 +37,7 @@ Dùng các số này làm mốc tham chiếu khi đánh giá dự phóng tài ch
 
 ## E-Commerce / DTC
 
-| Chỉ số | Khoảng lành mạnh | Cờ đỏ |
+| Chỉ số | Khoảng lành mạnh | Red Flag |
 |--------|--------------|----------|
 | Biên lợi nhuận gộp | 50-70% | <40% |
 | CAC (trả phí) | $20-$80 | >$150 khi AOV <$50 |
@@ -47,7 +47,7 @@ Dùng các số này làm mốc tham chiếu khi đánh giá dự phóng tài ch
 
 ## App tiêu dùng (sống bằng quảng cáo)
 
-| Chỉ số | Khoảng lành mạnh | Cờ đỏ |
+| Chỉ số | Khoảng lành mạnh | Red Flag |
 |--------|--------------|----------|
 | Tỉ lệ DAU/MAU | 20-50% | <10% |
 | Retention D1 | 25-40% | <15% |

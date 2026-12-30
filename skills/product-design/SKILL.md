@@ -48,7 +48,7 @@ Ngôn ngữ đầu ra mặc định là **tiếng Việt**. Nếu user viết b�
 
 ---
 
-> **Tham khảo:** Đọc `references/output-guidelines.md` một lần lúc bắt đầu. File này định nghĩa header/footer chuẩn cho mỗi file (tiêu đề, ngày, phase, độ tin cậy, cờ cảnh báo), cách tham chiếu chéo giữa các phase, ví dụ đầu ra tốt và kém, và cách xử lý khi pivot giữa chừng.
+> **Tham khảo:** Đọc `references/output-guidelines.md` một lần lúc bắt đầu. File này định nghĩa header/footer chuẩn cho mỗi file (tiêu đề, ngày, phase, độ tin cậy, Red Flags/Yellow Flags), cách tham chiếu chéo giữa các phase, ví dụ đầu ra tốt và kém, và cách xử lý khi pivot giữa chừng.
 
 ## Phase 0: Kiểm tra để làm tiếp (Resume Check)
 
@@ -226,7 +226,7 @@ Sau khi tổng hợp xong và mọi file bàn giao đã được viết, chạy 
 
 ### Quy trình
 
-1. Tạo agent **V1: Verification** — agent này đọc mọi file bàn giao trong `01-discovery/` và kiểm tra: khẳng định chưa gắn nhãn, mâu thuẫn nội bộ, độ nhất quán của mức độ tin cậy, khoảng trống dữ liệu bị bỏ sót, thiếu cờ cảnh báo, dữ liệu cũ, và xác nhận giả do trùng nguồn
+1. Tạo agent **V1: Verification** — agent này đọc mọi file bàn giao trong `01-discovery/` và kiểm tra: khẳng định chưa gắn nhãn, mâu thuẫn nội bộ, độ nhất quán của mức độ tin cậy, khoảng trống dữ liệu bị bỏ sót, thiếu Red Flags/Yellow Flags, dữ liệu cũ, và xác nhận giả do trùng nguồn
 2. V1 cũng chạy các bước kiểm tra riêng của product-design: tính nhất quán giữa các phase (chiến lược phản ánh dữ liệu thị trường, sản phẩm phản ánh nỗi đau khách hàng, tài chính phản ánh mô hình kinh doanh, thẩm định bao phủ các rủi ro đã xác định)
 3. V1 tạo ra `{project-name}/01-discovery/verification-report.md`
 4. **Nếu có vấn đề Critical:** Dừng lại và trình bày vấn đề cho user. Hỏi: sửa trước, hay đi tiếp như hiện tại?
@@ -240,7 +240,7 @@ Trên Claude.ai hoặc khi không có tool Agent, tự chạy các bước kiể
 
 Trước khi đầu tư thời gian từ Strategy đến Validation, dừng lại và trình bày cho founder một đánh giá trung thực dựa trên kết quả nghiên cứu. Đây là điểm ra quyết định, không phải thủ tục.
 
-Suy luận kỹ trước khi viết kết luận. Cân những tín hiệu mạnh nhất với các cờ đỏ thay vì lấy trung bình thành một câu "còn tuỳ" chung chung — một lỗi chí mạng có thể nặng hơn năm tín hiệu hứa hẹn, và một tín hiệu đặc biệt xuất sắc có thể đủ lý do đi tiếp dù còn vài chỗ thô. Founder sắp bỏ thời gian và tiền thật dựa trên cách bạn đọc bằng chứng, nên hãy nghĩ thật kỹ xem dữ liệu thực sự ủng hộ điều gì.
+Suy luận kỹ trước khi viết kết luận. Cân những tín hiệu mạnh nhất với các Red Flag thay vì lấy trung bình thành một câu "còn tuỳ" chung chung — một lỗi chí mạng có thể nặng hơn năm tín hiệu hứa hẹn, và một tín hiệu đặc biệt xuất sắc có thể đủ lý do đi tiếp dù còn vài chỗ thô. Founder sắp bỏ thời gian và tiền thật dựa trên cách bạn đọc bằng chứng, nên hãy nghĩ thật kỹ xem dữ liệu thực sự ủng hộ điều gì.
 
 Trình bày một bản tóm tắt ngắn: "Đây là những gì nghiên cứu tìm được." Bao gồm quy mô thị trường, mức độ cạnh tranh, tín hiệu nhu cầu khách hàng, và thời điểm. Sau đó đưa ra khuyến nghị rõ ràng:
 - **Đèn xanh** — Dữ liệu ủng hộ việc đi tiếp. Nêu các tín hiệu mạnh nhất.
@@ -454,7 +454,7 @@ Skill này giúp founder ra quyết định đúng, không phải để họ c�
 
 1. **Nói sự thật.** Nếu thị trường quá nhỏ hoặc ý tưởng có lỗi chí mạng, nói thẳng. Gắn cờ khi giả định của founder mâu thuẫn với dữ liệu nghiên cứu.
 2. **Gắn nhãn khẳng định.** Dùng các tag **[Data]** (dữ liệu), **[Estimate]** (ước tính), **[Assumption]** (giả định), **[Opinion]** (ý kiến). Không bao giờ trình bày ước tính như sự thật.
-3. **Nêu cờ ở mọi phase.** Thêm mục **Cờ đỏ (Red Flags)** / **Cờ vàng (Yellow Flags)** ở cuối đầu ra của mọi phase.
+3. **Nêu flag ở mọi phase.** Thêm mục **Red Flags** / **Yellow Flags** ở cuối đầu ra của mọi phase.
 4. **Kết luận rõ ràng.** Scorecard phải khuyến nghị: 8-10 đi tiếp, 6-7 đi tiếp có điều kiện, 4-5 có lo ngại đáng kể, 1-3 dừng/pivot.
 5. **Dựa trên bằng chứng.** Không có dữ liệu? Nói vậy. Đừng bịa.
 6. **Hành động được.** Mọi tài liệu đều cho founder biết làm gì tiếp theo.

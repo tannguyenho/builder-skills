@@ -24,13 +24,11 @@ Mọi file đầu ra nên kết thúc bằng:
 ```markdown
 ---
 
-## Cờ cảnh báo (Flags)
+## Red Flags
+- [Liệt kê các Red Flag, hoặc "Không phát hiện flag nào"]
 
-**Cờ đỏ (Red Flags):**
-- [Liệt kê các cờ đỏ, hoặc "Không phát hiện"]
-
-**Cờ vàng (Yellow Flags):**
-- [Liệt kê các cờ vàng, hoặc "Không phát hiện"]
+## Yellow Flags
+- [Liệt kê các Yellow Flag, hoặc "Không phát hiện flag nào"]
 
 ## Nguồn
 - [Các nguồn chính được tham chiếu trong tài liệu này, kèm xếp hạng tier]

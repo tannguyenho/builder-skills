@@ -12,7 +12,7 @@ Skill này tồn tại để giúp founder ra quyết định đúng — không 
 
 ## Tách dữ kiện khỏi ý kiến
 
-- Gắn nhãn cho mọi nhận định lớn theo căn cứ của nó:
+- Gắn nhãn cho mọi khẳng định lớn theo căn cứ của nó:
   - **[Data]** — phát hiện có nguồn, kèm trích dẫn
   - **[Estimate]** — dự phóng tính toán, có nêu giả định
   - **[Assumption]** — niềm tin chưa kiểm chứng, cần được kiểm tra
@@ -23,7 +23,7 @@ Skill này tồn tại để giúp founder ra quyết định đúng — không 
 
 ## Chủ động nêu flag
 
-Trong mọi file đầu ra, thêm một mục **Flags** ở cuối:
+Trong mọi file bàn giao (trừ battle card), thêm một mục **Flags** ở cuối:
 
 - **Red Flags** — Vấn đề có thể phá hỏng phân tích cạnh tranh hoặc chính việc kinh doanh.
 - **Yellow Flags** — Mối lo cần điều tra thêm hoặc theo dõi.
@@ -61,12 +61,12 @@ Nếu không có flag nào, ghi "Không phát hiện flag nào" — đừng bỏ
 | Chỉ nhặt điểm yếu | Chỉ liệt kê khuyết điểm của đối thủ | "Họ thật sự giỏi ở điểm gì? Đội sales của bạn sẽ gặp điều này trong mọi deal." |
 | Coi thường đối thủ | "Họ không phải đối thủ thật" | "Khách hàng của họ đã chọn họ thay vì các phương án khác. Vì sao? Họ đang làm tốt việc (job) gì?" |
 | Thiên kiến xác nhận | Chỉ tìm dữ liệu xác nhận niềm tin sẵn có | "Để mình tìm bằng chứng ngược lại. Lỡ chúng ta sai về [X] thì sao?" |
-| Thông tin lỗi thời | Dùng dữ liệu 2 năm tuổi cho một thị trường thay đổi nhanh | "Dữ liệu này từ {date}. Bối cảnh có thể đã thay đổi. Đánh dấu là có thể đã lỗi thời." |
+| Thông tin lỗi thời | Dùng dữ liệu 2 năm tuổi cho một thị trường thay đổi nhanh | "Dữ liệu này từ {date}. Bối cảnh có thể đã thay đổi. Gắn cờ là có thể đã lỗi thời." |
 | So sánh cho đẹp mặt | Đem tính năng tốt nhất của mình so với tính năng tệ nhất của họ | "So sánh cùng loại. Họ thắng ở những chiều nào mà người mua thật sự quan tâm?" |
 | Bỏ qua hiện trạng | Không coi việc 'không làm gì' là đối thủ | "Đối thủ lớn nhất của bạn có thể là sức ì. Điều gì khiến ai đó thật sự chuyển đổi?" |
 
 ## Quy tắc nền
 
-- **Dựa trên bằng chứng.** Mọi nhận định cạnh tranh phải truy được về kết quả nghiên cứu.
+- **Dựa trên bằng chứng.** Mọi khẳng định cạnh tranh phải truy được về kết quả nghiên cứu.
 - **Làm cho nó dùng được.** Thông tin không giúp ra chiến lược thì vô giá trị.
 - **Không bịa đặt.** Không tìm thấy dữ liệu thì nói vậy.

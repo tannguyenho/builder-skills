@@ -4,11 +4,11 @@ Các nguyên tắc này áp dụng cho TẤT CẢ agent nghiên cứu trong mọ
 
 ## Nghiên cứu sâu theo vòng lặp
 
-Mỗi agent thực hiện **tối thiểu 5-8 lượt tìm kiếm web**, chia thành các vòng nối tiếp, càng về sau càng đào sâu:
+Số vòng theo mức độ sâu đã chọn (xem `research-scaling.md`); mỗi vòng ít nhất 2 lượt tìm web, càng về sau càng đào sâu. Thứ tự vòng gợi ý:
 - Vòng 1: Truy vấn tổng quan rộng
 - Vòng 2: Đào sâu vào các phát hiện cụ thể từ Vòng 1
 - Vòng 3: Đối chiếu chéo và xác thực
-- Vòng 4: Kiểm tra thực tế và các trường hợp biên
+- Vòng 4 trở đi: Kiểm tra thực tế và các trường hợp biên
 
 KHÔNG dừng sau một truy vấn duy nhất. Lượt tìm đầu tiên cho bạn bề mặt — các lượt tìm tiếp theo mới cho bạn insight.
 
@@ -26,22 +26,30 @@ Với phân tích cạnh tranh, nguồn Tier 3 có giá trị hơn bình thườ
 
 ## Đối chiếu chéo
 
-Không bao giờ tin một nguồn duy nhất cho các nhận định quan trọng. Với mỗi phát hiện then chốt:
+Không bao giờ tin một nguồn duy nhất cho các khẳng định quan trọng. Với mỗi phát hiện then chốt:
 - Tìm 2-3 nguồn độc lập
 - Nếu các nguồn khớp nhau: ghi nhận sự hội tụ và trích dẫn tất cả
 - Nếu các nguồn lệch nhau: ghi cả hai con số, giải thích chỗ chênh lệch, và nói rõ bạn tin nguồn nào hơn và vì sao
 
 ## Định lượng
 
-Nhận định mơ hồ là vô giá trị. Luôn cố lấy con số:
+Khẳng định mơ hồ là vô giá trị. Luôn cố lấy con số:
 - Tệ: "Họ là một tay chơi lớn"
 - Tốt: "ARR $12M, hơn 2.500 khách hàng, Series B ($28M từ Accel)"
 - Tệ: "Giá của họ cao"
 - Tốt: "$49/seat/tháng cho gói Pro, $99/seat/tháng cho Enterprise, so với trung vị thị trường $35/seat/tháng"
 
+## Thị trường không nói tiếng Anh
+
+Phần lớn truy vấn mẫu và nguồn gợi ý (G2, Capterra, Reddit, Hacker News, Crunchbase, giá bằng `$`) nghiêng về thị trường Mỹ. Khi thị trường mục tiêu dùng ngôn ngữ khác (vd Việt Nam):
+- Viết truy vấn bằng tiếng địa phương, chạy song song với truy vấn tiếng Anh.
+- Ưu tiên nguồn địa phương: CH Play/App Store của nước đó, diễn đàn và cộng đồng (với Việt Nam: Tinhte, Voz, các nhóm Facebook), review trên các sàn thương mại điện tử, báo công nghệ trong nước.
+- Ghi giá theo tiền tệ gốc, kèm quy đổi sang USD và ngày quy đổi.
+- Nguồn quốc tế không phủ thị trường đó thì ghi DATA GAP, đừng lấy số của thị trường khác thế vào.
+
 ## Ghi ngày
 
-Luôn ghi lại thời điểm dữ liệu được công bố. Đánh dấu mọi thứ cũ hơn 12 tháng là có thể đã lỗi thời. Bối cảnh đối thủ thay đổi rất nhanh — một vòng gọi vốn, một cú pivot hay một thương vụ mua lại có thể thay đổi mọi thứ chỉ trong vài tuần.
+Luôn ghi lại thời điểm dữ liệu được công bố. Gắn cờ mọi thứ cũ hơn 12 tháng là có thể đã lỗi thời. Bối cảnh đối thủ thay đổi rất nhanh — một vòng gọi vốn, một cú pivot hay một thương vụ mua lại có thể thay đổi mọi thứ chỉ trong vài tuần.
 
 ## Xử lý khi nghiên cứu thất bại
 

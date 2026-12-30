@@ -10,15 +10,14 @@ description: >-
   của mình là ai", "phân tích đối thủ", "nghiên cứu đối thủ", "so sánh giá đối
   thủ", "ai khác đang làm mảng này", "lợi thế cạnh tranh", "who are my
   competitors", "competitive analysis", "competitor research", "battle cards",
-  "pricing comparison", "competitor pricing", "market players", "competitive
-  intelligence", "competitive landscape", "who else is in this space",
-  "competitive moat", hoặc mọi yêu cầu lập hồ sơ, so sánh, vẽ bản đồ đối thủ
-  trong một nhóm sản phẩm. Chạy độc lập — không cần đã chạy product-design trước.
+  "competitive landscape", hoặc mọi yêu cầu lập hồ sơ, so sánh, vẽ bản đồ đối
+  thủ trong một nhóm sản phẩm. Chạy độc lập — không cần đã chạy product-design
+  trước.
 ---
 
 # Product Competitors
 
-Phân tích đối thủ cạnh tranh chuyên sâu, vượt xa mức hồ sơ bề mặt. Tạo ra battle card dùng được ngay, phân tích bức tranh giá và bản đồ điểm yếu chiến lược bằng dữ liệu web thật.
+Phân tích đối thủ cạnh tranh chuyên sâu, vượt xa mức hồ sơ bề mặt. Tạo ra battle card dùng được ngay, bức tranh giá và ma trận tính năng bằng dữ liệu web thật.
 
 ## Cách hoạt động
 
@@ -99,7 +98,7 @@ Sau intake, đánh giá độ phức tạp của thị trường và trình bày
 1. Chấm điểm ba yếu tố từ intake: độ rộng thị trường (1-3), số đối thủ đã biết (1-3), phạm vi địa lý (1-3)
 2. Cộng điểm (khoảng 3-9) và quy ra mức: Light (3-4), Standard (5-7), Deep (8-9)
 3. Trình bày bảng Độ sâu nghiên cứu cho user (xem mẫu chính xác trong `research-scaling.md`)
-4. Chờ user trả lời: **light**, **deep**, hoặc **ok** để chấp nhận đề xuất
+4. Nếu user đã chọn mức từ trước (vd "nhanh", "light", "kỹ", "deep"): chỉ báo mức đã chọn rồi bắt đầu luôn, không chờ. Nếu chưa: chờ user trả lời **light**, **deep**, hoặc **ok** để chấp nhận đề xuất
 5. Ghi mức đã chọn vào PROGRESS.md
 
 Mức đã chọn quyết định số agent mỗi đợt và số vòng tìm kiếm mỗi agent ở Giai đoạn 2. Xem cấu hình chính xác từng đợt theo mức trong `research-scaling.md`.
@@ -116,6 +115,8 @@ Kiểm tra xem tool `Agent` có sẵn không:
 
 - **Có tool Agent (Claude Code):** Tạo tất cả agent trong mỗi đợt chạy song song. Cách này nhanh hơn.
 - **KHÔNG có tool Agent (Claude.ai, web):** Chạy nghiên cứu tuần tự, theo đúng các mẫu (template). Độ sâu như nhau, chỉ chậm hơn.
+
+Khi giao cho agent: dán nguyên khối mẫu, kèm đường dẫn tuyệt đối tới `references/research-principles.md`, `references/honesty-protocol.md` và thư mục `{project-name}/raw/`. Subagent không tự biết các file này nằm ở đâu.
 
 ### Tìm kiếm web
 
@@ -167,7 +168,7 @@ Gói gọn trong một tin nhắn — đây là bước kiểm tra nhanh cho th�
 
 > **Tham khảo:** Đọc `references/research-synthesis.md` để lấy quy trình tổng hợp và mẫu battle card.
 
-Sau điểm dừng, tổng hợp các phát hiện thô thành sản phẩm chiến lược. Bước này tạo ra giá trị thật — không phải báo cáo lại, mà là ghép mẫu (pattern-matching) xuyên suốt các nguồn dữ liệu.
+Sau điểm dừng, tổng hợp các phát hiện thô thành các file bàn giao mang tính chiến lược. Bước này tạo ra giá trị thật — không phải báo cáo lại, mà là ghép mẫu (pattern-matching) xuyên suốt các nguồn dữ liệu.
 
 ### Cách tổng hợp
 
@@ -176,46 +177,21 @@ Tổng hợp là nơi dữ liệu đối thủ thô trở thành chiến lược
 1. Đọc tất cả file thô trước khi viết bất cứ gì
 2. Nối các phát hiện giữa các đợt: khoảng trống giá + phàn nàn của khách + tín hiệu tuyển dụng = cơ hội chiến lược
 3. Chỉ ra mâu thuẫn giữa các nguồn và giải thích nên tin nguồn nào
-4. Chấm độ tin cậy cho mỗi nhận định lớn (Cao / Trung bình / Thấp)
+4. Chấm độ tin cậy cho mỗi khẳng định lớn (Cao / Trung bình / Thấp)
 5. Làm rõ hàm ý chiến lược — không chỉ dữ kiện, mà dữ kiện đó có nghĩa là gì
 6. Gom mọi chỗ thiếu dữ liệu từ các file thô vào một mục riêng "Chỗ thiếu dữ liệu & Giới hạn nghiên cứu" trong competitors-report — phân tích nào cũng có điểm mù, nói rõ chúng ra giúp tránh tự tin sai chỗ
 7. Đưa cả các giải pháp liền kề vào (nền tảng rộng hơn, cách làm thủ công, công cụ từ nhóm sản phẩm lân cận) — khách hàng không chỉ chọn giữa các đối thủ trực tiếp, họ chọn giữa các phương án "tạm đủ dùng" từ các mảng lân cận
 
 ### Các file đầu ra
 
-Mọi file sản phẩm phải mở đầu bằng header chuẩn: `# {Tiêu đề}: {product}` rồi tới `*Skill: product-competitors | Ngày tạo: {date}*`. Mọi file sản phẩm phải kết thúc bằng các mục Red Flags, Yellow Flags và Nguồn (Sources).
+Viết theo đúng mẫu trong `references/research-synthesis.md`:
 
-**`{project-name}/competitors-report.md`** — Sản phẩm chính:
-- Tóm tắt điều hành (tổng quan bối cảnh cạnh tranh trong 5 câu)
-- Đánh giá mức độ tập trung thị trường (phân mảnh / đang hợp nhất / bị thống trị)
-- Phát hiện chính theo từng chiều nghiên cứu
-- Cơ hội chiến lược (nên cạnh tranh ở đâu)
-- Rủi ro chiến lược (nên tránh ở đâu)
-- Đánh giá hào cạnh tranh (moat) (hiệu ứng mạng, chi phí chuyển đổi, hào dữ liệu, thương hiệu, quy mô)
-- Chỗ thiếu dữ liệu & giới hạn nghiên cứu (bắt buộc — gom từ tất cả file thô)
-- Red flags và yellow flags
+- `{project-name}/competitors-report.md` — báo cáo chính
+- `{project-name}/competitive-matrix.md` — ma trận tính năng
+- `{project-name}/pricing-landscape.md` — bức tranh giá
+- `{project-name}/battle-cards/{competitor-name}.md` — mỗi đối thủ một battle card
 
-**`{project-name}/competitive-matrix.md`** — Bảng so sánh tính năng:
-- Tính năng ở hàng, đối thủ ở cột
-- Đánh giá: mạnh / đạt / yếu / không có
-- Làm nổi bật các khoảng trống mà chưa đối thủ nào phục vụ tốt
-- Có cả sản phẩm của bạn (hoặc để chỗ trống nếu chưa ra mắt)
-
-**`{project-name}/pricing-landscape.md`** — Phân tích giá riêng:
-- So sánh từng gói giữa tất cả đối thủ
-- Phân tích value metric (mỗi bên tính tiền theo cái gì và vì sao)
-- Phân tích tâm lý giá (neo giá, gói mồi, chiến lược freemium)
-- Bản đồ định vị giá (trục: giá so với độ sâu tính năng)
-- Khoảng trống về giá — nơi còn chỗ để định vị
-- Ma trận chi phí chuyển đổi (theo từng đối thủ: kỹ thuật, hợp đồng, cảm xúc)
-
-**`{project-name}/battle-cards/{competitor-name}.md`** — Mỗi đối thủ một file:
-- Định dạng một trang: họ là ai, điểm mạnh, điểm yếu
-- Cách thắng họ (luận điểm cụ thể khi trao đổi)
-- Khi nào họ thắng bạn (hãy thành thật)
-- Phản đối thường gặp của khách và cách trả lời
-- Điểm yếu then chốt có thể khai thác
-- Tín hiệu rời bỏ (vì sao khách của họ bỏ đi)
+Mọi file bàn giao mở đầu bằng header chuẩn `# {Tiêu đề}: {market/product}` rồi `*Skill: product-competitors | Ngày tạo: {date}*`, và kết thúc bằng các mục Red Flags, Yellow Flags và Nguồn. Battle card được miễn vì chỉ dài một trang; nguồn ghi ngay cạnh từng bằng chứng.
 
 ### Dữ liệu thô
 
@@ -226,19 +202,20 @@ Giữ các file nghiên cứu thô trong `{project-name}/raw/` để tham khảo
 - `forum-mining.md`
 - `gtm-analysis.md`
 - `strategic-signals.md`
+- Chỉ ở mức Deep: `adjacent-profiles.md`, `social-sentiment.md`, `tech-stack.md` (xem `research-scaling.md`)
 
 ---
 
 ## Giai đoạn 3.5: Kiểm chứng nghiên cứu
 
-Sau khi tổng hợp xong và mọi file sản phẩm đã được ghi, chạy một lượt kiểm chứng.
+Sau khi tổng hợp xong và mọi file bàn giao đã được viết, chạy một lượt kiểm chứng.
 
 > **Tham khảo:** Đọc `references/verification-agent.md` để lấy toàn bộ quy trình kiểm chứng, các kiểm tra chung và các kiểm tra riêng cho skill này.
 
 ### Quy trình
 
-1. Tạo agent **V1: Kiểm chứng (Verification)** — agent đọc tất cả file sản phẩm và kiểm tra: nhận định không gắn nhãn, mâu thuẫn nội bộ, độ nhất quán của mức tin cậy, thiếu mục chỗ thiếu dữ liệu, thiếu flag, dữ liệu cũ, và việc dùng trùng một nguồn như thể đối chiếu độc lập
-2. V1 cũng chạy các kiểm tra riêng của product-competitors: battle card nhất quán với báo cáo, ma trận khớp với hồ sơ, bức tranh giá nhất quán với hồ sơ, các sản phẩm ăn khớp với nhau
+1. Tạo agent **V1: Kiểm chứng (Verification)** — agent đọc tất cả file bàn giao và kiểm tra: khẳng định không gắn nhãn, mâu thuẫn nội bộ, độ nhất quán của mức tin cậy, thiếu mục chỗ thiếu dữ liệu, thiếu Red Flags/Yellow Flags, dữ liệu cũ, và việc dùng trùng một nguồn như thể đối chiếu độc lập
+2. V1 cũng chạy các kiểm tra riêng của product-competitors: battle card nhất quán với báo cáo, ma trận khớp với hồ sơ, bức tranh giá nhất quán với hồ sơ, các file bàn giao ăn khớp với nhau
 3. V1 tạo ra `{project-name}/verification-report.md`
 4. **Nếu có vấn đề Nghiêm trọng (Critical):** Dừng lại và trình bày cho user. Hỏi: sửa trước, hay cứ tiếp tục như hiện tại?
 5. **Nếu chỉ có Cảnh báo/Thông tin (Warnings/Info):** Hiển thị tóm tắt một dòng
@@ -247,21 +224,17 @@ Trên Claude.ai hoặc khi không có tool Agent, tự chạy các kiểm tra n�
 
 ---
 
+## Giai đoạn 4: Bàn giao
+
+1. Tóm tắt kết quả trong chat, tối đa 5 dòng: bức tranh cạnh tranh, cơ hội lớn nhất, rủi ro lớn nhất.
+2. Liệt kê đường dẫn các file bàn giao và `verification-report.md`.
+3. Đánh dấu mọi giai đoạn đã xong trong PROGRESS.md, ghi trạng thái "Hoàn tất" để lần gọi sau biết phiên đã kết thúc.
+
+---
+
 ## Quy tắc trung thực (Honesty Protocol)
 
-> **Tham khảo:** Đọc `references/honesty-protocol.md` để lấy toàn bộ quy tắc và chi tiết các anti-pattern.
-
-Thông tin cạnh tranh chỉ hữu ích khi trung thực. Các quy tắc lõi áp dụng (gắn nhãn nhận định, định lượng, khai báo chỗ thiếu), cộng thêm các quy tắc riêng cho phân tích cạnh tranh:
-
-1. **Không cổ vũ suông.** Nếu đối thủ khách quan giỏi hơn ở điểm nào, nói thẳng. Battle card mà lờ đi điểm mạnh của đối thủ thì vô dụng trong các cuộc bán hàng thật.
-2. **Gắn nhãn nhận định.** Dùng các nhãn **[Data]**, **[Estimate]**, **[Assumption]**, **[Opinion]**. Không bao giờ trình bày phỏng đoán như sự thật.
-3. **Định lượng.** "ARR $12M, tăng 40% so với cùng kỳ năm trước" chứ không phải "họ đang tăng nhanh".
-4. **Ghi ngày cho mọi thứ.** Đánh dấu dữ liệu cũ hơn 12 tháng.
-5. **Khai báo chỗ thiếu.** "DATA GAP: Không tìm được dữ liệu đáng tin về [X]" luôn tốt hơn bịa đặt.
-6. **Nêu rõ red flag.** Nếu bối cảnh cạnh tranh trông khốc liệt, nói thẳng.
-7. **Chống thiên kiến xác nhận (confirmation bias).** Khi nghiên cứu xác nhận đúng điều founder vốn đã tin, hãy đào sâu thêm. Tìm bằng chứng ngược lại.
-
-Xem `references/honesty-protocol.md` để có đầy đủ bảng anti-pattern (6 mục) và quy tắc chi tiết.
+Đọc `references/honesty-protocol.md` ở đầu phiên. Bắt buộc: gắn nhãn [Data]/[Estimate]/[Assumption]/[Opinion], ghi DATA GAP thay vì bịa, định lượng thay vì nói chung chung, ghi ngày cho dữ liệu và đánh dấu dữ liệu cũ hơn 12 tháng, thừa nhận điểm mạnh của đối thủ.
 
 ---
 
@@ -272,10 +245,10 @@ Chỉ đọc những gì cần cho giai đoạn hiện tại.
 | File | Khi nào đọc | ~Số dòng | Mục đích |
 |------|-------------|--------|---------|
 | `honesty-protocol.md` | Đầu phiên | ~72 | Toàn bộ quy tắc trung thực kèm anti-pattern |
-| `research-principles.md` | Trước khi bắt đầu Giai đoạn 2 | ~54 | Chất lượng nguồn, đối chiếu chéo, chỗ thiếu dữ liệu |
+| `research-principles.md` | Trước khi bắt đầu Giai đoạn 2 | ~62 | Chất lượng nguồn, đối chiếu chéo, chỗ thiếu dữ liệu, thị trường không nói tiếng Anh |
 | `research-wave-1-profiles-pricing.md` | Khi chạy Đợt 1 | ~186 | Mẫu agent cho hồ sơ + giá |
-| `research-wave-2-sentiment-mining.md` | Khi chạy Đợt 2 | ~198 | Mẫu agent cho khai thác review + diễn đàn |
+| `research-wave-2-sentiment-mining.md` | Khi chạy Đợt 2 | ~199 | Mẫu agent cho khai thác review + diễn đàn |
 | `research-wave-3-gtm-signals.md` | Khi chạy Đợt 3 | ~199 | Mẫu agent cho GTM + tín hiệu chiến lược |
-| `research-synthesis.md` | Sau khi xong mọi đợt | ~237 | Cách tổng hợp + mẫu battle card |
-| `research-scaling.md` | Sau intake, trước Giai đoạn 2 | ~106 | Chấm điểm độ phức tạp, định nghĩa mức, cấu hình từng đợt |
-| `verification-agent.md` | Sau khi tổng hợp | ~126 | Quy trình kiểm chứng, kiểm tra chung + kiểm tra riêng của skill |
+| `research-synthesis.md` | Sau khi xong mọi đợt | ~260 | Cách tổng hợp + mẫu battle card |
+| `research-scaling.md` | Sau intake, trước Giai đoạn 2 | ~116 | Chấm điểm độ phức tạp, định nghĩa mức, cấu hình từng đợt, agent Light/Deep |
+| `verification-agent.md` | Sau khi tổng hợp | ~131 | Quy trình kiểm chứng, kiểm tra chung + kiểm tra riêng của skill |

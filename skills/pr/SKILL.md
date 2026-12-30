@@ -7,6 +7,13 @@ description: >-
   "soạn body cho PR này", "write the PR body", "draft a PR description".
 ---
 
+## Cách làm
+
+1. Đọc diff so với nhánh gốc: `git diff <base>...HEAD` (nếu PR đã có thì `gh pr diff`). Không rõ nhánh gốc thì hỏi.
+2. Lấy bằng chứng từ output test hoặc ảnh chụp đã có trong phiên, hoặc chạy test phủ thay đổi. Không có thì ghi `Chưa có bằng chứng: <lý do>` (vd PR chỉ sửa tài liệu); không bịa trước/sau.
+3. In body ra chat. Chỉ chạy `gh pr create` / `gh pr edit --body` khi user yêu cầu.
+4. Đọc `GLOSSARY.md` nếu có, để dùng đúng thuật ngữ domain.
+
 Dùng mẫu này khi viết body cho PR:
 
 ```markdown
@@ -25,7 +32,7 @@ Dùng mẫu này khi viết body cho PR:
 
 <tuỳ chọn: mô tả>
 
-**Phạm vi ảnh hưởng:** <mô tả bằng một từ>
+**Phạm vi ảnh hưởng:** <hẹp / vừa / rộng>
 
 <tuỳ chọn: các hệ quả có thể xảy ra khi merge>
 ```
@@ -151,7 +158,7 @@ function expandSkill(command: string): string {
 
 #### Hướng dẫn
 
-Đặt mỗi hình minh hoạ ngay cạnh đoạn chữ ngắn mà nó hỗ trợ. Chỉ giữ lại những lời gọi, file, prop, state và ranh giới cần thiết để trả lời câu hỏi hiện tại của user hoặc các phương án để giải quyết điểm đang thảo luận.
+Đặt mỗi hình minh hoạ ngay cạnh đoạn chữ ngắn mà nó hỗ trợ. Chỉ giữ lại những lời gọi, file, prop, state và ranh giới cần thiết để reviewer hiểu thay đổi và rủi ro của nó.
 
 Bạn có thể dùng một trong các cách trên, có thể dùng vài cách, nhưng khó mà dùng hết. Hãy tự phán đoán và đừng làm user bị ngợp.
 
@@ -168,3 +175,5 @@ Bằng chứng dựa trên việc chạy thực tế là hạng A. Kết quả t
 Mô tả đây là cửa một chiều hay cửa hai chiều. Bạn có thể quay lui qua cửa hai chiều, nhưng không thể với cửa một chiều. Một PR rollback rẻ thì rủi ro thấp hơn. Những thay đổi có hành động phá huỷ dữ liệu hoặc quyết định khó đảo ngược là cửa một chiều.
 
 Phạm vi ảnh hưởng (blast radius) là mức tác động hoặc phạm vi tiềm tàng của các thay đổi mà PR này đưa vào. Cân nhắc mọi khả năng. Ví dụ như xô lệch layout, làm hỏng phía sử dụng (consumer), khả năng hiển thị trên mobile, v.v.
+
+Thang: **hẹp** = một màn hình hoặc một module; **vừa** = vài module hoặc một luồng người dùng; **rộng** = nhiều consumer hoặc toàn app.

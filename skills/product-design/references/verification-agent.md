@@ -1,6 +1,6 @@
 # Quy trình của agent kiểm chứng (Verification Agent Protocol)
 
-Sau khi tổng hợp xong, tạo một **agent kiểm chứng (V1)** để rà soát mọi sản phẩm bàn giao về độ nhất quán, chính xác và đầy đủ. Bước này bắt những vấn đề mà từng agent riêng lẻ và bước tổng hợp có thể bỏ sót.
+Sau khi tổng hợp xong, tạo một **agent kiểm chứng (V1)** để rà soát mọi file bàn giao về độ nhất quán, chính xác và đầy đủ. Bước này bắt những vấn đề mà từng agent riêng lẻ và bước tổng hợp có thể bỏ sót.
 
 ## Khi nào chạy
 
@@ -32,18 +32,18 @@ Xác minh rằng mức độ tin cậy khớp với bằng chứng:
 - Mọi mục chính phải có mức độ tin cậy
 
 ### 4. Khai báo khoảng trống dữ liệu
-Mọi sản phẩm bàn giao phải có mục Khoảng trống dữ liệu (Data Gaps). Gắn cờ:
+Mọi file bàn giao phải có mục Khoảng trống dữ liệu (Data Gaps). Gắn cờ:
 - File thiếu hẳn mục Khoảng trống dữ liệu
 - Các mục mà dữ liệu rõ ràng mỏng nhưng không khai báo khoảng trống
-- Khoảng trống được nhắc trong file thô nhưng không được đưa vào sản phẩm bàn giao đã tổng hợp
+- Khoảng trống được nhắc trong file thô nhưng không được đưa vào file bàn giao đã tổng hợp
 
-### 5. Có cờ cảnh báo
-Mọi sản phẩm bàn giao phải kết thúc bằng mục Cờ đỏ và Cờ vàng. Gắn cờ:
+### 5. Có flag
+Mọi file bàn giao phải kết thúc bằng mục Red Flags và Yellow Flags. Gắn cờ:
 - File thiếu các mục này
-- File ghi "Không phát hiện cờ nào" trong khi nội dung rõ ràng có rủi ro
+- File ghi "Không phát hiện flag nào" trong khi nội dung rõ ràng có rủi ro
 
 ### 6. Dữ liệu cũ
-Gắn cờ mọi điểm dữ liệu cũ hơn 18 tháng mà không được đánh dấu là có thể đã lỗi thời.
+Gắn cờ mọi điểm dữ liệu cũ hơn 18 tháng mà không được ghi chú là có thể đã lỗi thời.
 
 ### 7. Trùng nguồn
 Gắn cờ khi cùng một nguồn được dùng làm "xác nhận độc lập" ở nhiều chỗ. Hai khẳng định cùng trích một bài blog thì không có kiểm chứng độc lập.
@@ -56,7 +56,7 @@ Ngoài các kiểm tra chung ở trên, xác minh thêm:
 - **Chiến lược phản ánh dữ liệu thị trường:** Lean Canvas, định vị và GTM ở Phase 4 có tham chiếu phát hiện cụ thể từ Phase 3 không? Gắn cờ các khẳng định chiến lược không có nghiên cứu hậu thuẫn.
 - **Sản phẩm phản ánh nỗi đau khách hàng:** Định nghĩa MVP (Phase 6) có giải quyết các nỗi đau hàng đầu được xác định trong `target-audience.md` không? Gắn cờ các tính năng không ánh xạ tới nhu cầu khách hàng nào đã được thẩm định.
 - **Tài chính phản ánh mô hình kinh doanh:** Dự phóng doanh thu (Phase 7) có dùng giá và unit economics từ `market-analysis.md` và `business-model.md` không? Gắn cờ các giả định dự phóng mâu thuẫn với dữ liệu nghiên cứu.
-- **Thẩm định bao phủ rủi ro chính:** Phân tích rủi ro (Phase 8) có xử lý các Cờ đỏ và khoảng trống dữ liệu đã nêu ở các phase trước không? Gắn cờ các rủi ro đã được xác định trong nghiên cứu nhưng vắng mặt ở phần thẩm định.
+- **Thẩm định bao phủ rủi ro chính:** Phân tích rủi ro (Phase 8) có xử lý các Red Flag và khoảng trống dữ liệu đã nêu ở các phase trước không? Gắn cờ các rủi ro đã được xác định trong nghiên cứu nhưng vắng mặt ở phần thẩm định.
 
 ### Nhất quán về số liệu
 - Các con số TAM/SAM/SOM phải nhất quán giữa `market-analysis.md`, `lean-canvas.md` và `revenue-model.md`
@@ -101,9 +101,9 @@ Cải thiện nhỏ và nhận xét.
 - [ ] Mọi khẳng định định lượng đều có nhãn
 - [ ] Không phát hiện mâu thuẫn nội bộ
 - [ ] Mức độ tin cậy nhất quán với bằng chứng
-- [ ] Mọi sản phẩm bàn giao đều khai báo khoảng trống dữ liệu
-- [ ] Mọi sản phẩm bàn giao đều có Cờ đỏ/Cờ vàng
-- [ ] Không có dữ liệu cũ chưa được đánh dấu
+- [ ] Mọi file bàn giao đều khai báo khoảng trống dữ liệu
+- [ ] Mọi file bàn giao đều có Red Flags/Yellow Flags
+- [ ] Không có dữ liệu cũ chưa được ghi chú
 - [ ] Không có xác nhận giả do trùng nguồn
 - [ ] Chiến lược phản ánh dữ liệu thị trường (giữa các phase)
 - [ ] Sản phẩm phản ánh nỗi đau khách hàng (giữa các phase)

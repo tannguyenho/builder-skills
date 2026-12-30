@@ -49,6 +49,6 @@ Luôn ghi thời điểm dữ liệu được công bố. Gắn cờ mọi thứ
 
 1. **Thử truy vấn khác.** Diễn đạt lại, dùng từ đồng nghĩa, thử góc khác. Ít nhất 3 biến thể trước khi kết luận là có khoảng trống.
 2. **Dùng dữ liệu đại diện (proxy).** Nếu không tìm được quy mô thị trường cho đúng phân khúc của bạn, tìm thị trường rộng hơn và ước tính tỉ trọng của phân khúc. Trình bày cách tính.
-3. **Khai báo khoảng trống rõ ràng.** Ghi: "KHOẢNG TRỐNG DỮ LIỆU: Không tìm được dữ liệu đáng tin về [X]. Proxy gần nhất: [Y]. Độ tin cậy: Thấp."
+3. **Khai báo khoảng trống rõ ràng.** Ghi: "DATA GAP: Không tìm được dữ liệu đáng tin về [X]. Proxy gần nhất: [Y]. Độ tin cậy: Thấp."
 4. **Không bao giờ bịa.** Nếu không có dữ liệu, nói vậy. Một câu "chưa biết" trung thực có giá trị hơn vô cùng so với một con số bịa ra.
 5. **Gợi ý cách lấp khoảng trống.** Chỉ ra các báo cáo cụ thể có thể có dữ liệu (kể cả khi phải trả phí), hoặc đề xuất nghiên cứu sơ cấp mà founder có thể tự làm.

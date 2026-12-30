@@ -9,7 +9,7 @@
 ```
 Nhiệm vụ nghiên cứu: Khai thác review của khách hàng về các đối thủ trong {product category}
 Bối cảnh: {tóm tắt sản phẩm từ intake}
-Đối thủ cần phân tích: {danh sách từ Đợt A}
+Đối thủ cần phân tích: {danh sách đối thủ từ Đợt 1}
 
 Khai thác review cho thấy khách hàng thật sự trải nghiệm gì — không phải những gì marketing của đối thủ hứa hẹn. Khoảng cách giữa lời hứa và thực tế chính là nơi cơ hội nằm.
 
@@ -105,7 +105,7 @@ Lưu vào: {project-name}/raw/review-mining.md
 ```
 Nhiệm vụ nghiên cứu: Khai thác diễn đàn và cộng đồng để lấy tiếng nói khách hàng về {product category}
 Bối cảnh: {tóm tắt sản phẩm từ intake}
-Đối thủ: {danh sách từ Đợt A}
+Đối thủ: {danh sách đối thủ từ Đợt 1}
 
 Khai thác diễn đàn bắt được những ý kiến không qua chọn lọc mà người ta sẽ không viết trong review chính thức. Nó cũng cho thấy đúng ngôn ngữ khách hàng dùng — mỏ vàng cho định vị và viết copy.
 

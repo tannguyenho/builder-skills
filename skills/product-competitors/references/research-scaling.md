@@ -69,6 +69,8 @@ Số agent hiển thị phải phản ánh đúng con số thực của skill n�
 
 **Tổng: 3 agent** (so với 6 ở Standard), 2-3 vòng tìm kiếm mỗi agent
 
+Cách giao việc cho agent gộp: dán cả hai khối mẫu của đợt (vd A1 và A2) vào cùng một prompt, rút số lượt tìm mỗi vòng cho vừa 2-3 vòng, và yêu cầu agent ghi đủ **cả hai** file thô như hai mẫu quy định (vd `raw/competitor-profiles.md` và `raw/pricing-intelligence.md`). Nhờ vậy bước tổng hợp vẫn có đủ 6 file thô như ở Standard.
+
 ### Standard (điểm 5-7, mặc định)
 
 Giữ nguyên cấu trúc đợt hiện tại:
@@ -96,6 +98,14 @@ Giữ nguyên cấu trúc đợt hiện tại:
 - C3: Tech stack & Phân tích sản phẩm (MỚI: phân tích lựa chọn công nghệ, hệ sinh thái API, độ sâu tích hợp và hào kỹ thuật của đối thủ)
 
 **Tổng: 9 agent**, 5-6 vòng tìm kiếm mỗi agent
+
+Ba agent mới không có mẫu riêng. Dựng prompt từ mẫu gần nhất, giữ nguyên bố cục (bối cảnh, các vòng tìm, định dạng đầu ra, mục Chỗ thiếu dữ liệu và Nguồn), chỉ thay phần nhiệm vụ bằng mô tả ở trên:
+
+| Agent | Dựng từ mẫu | Ghi vào |
+|-------|-------------|---------|
+| A3 | A1 (`research-wave-1-profiles-pricing.md`) | `{project-name}/raw/adjacent-profiles.md` |
+| B3 | B2 (`research-wave-2-sentiment-mining.md`) | `{project-name}/raw/social-sentiment.md` |
+| C3 | C2 (`research-wave-3-gtm-signals.md`) | `{project-name}/raw/tech-stack.md` |
 
 ## PROGRESS.md
 
