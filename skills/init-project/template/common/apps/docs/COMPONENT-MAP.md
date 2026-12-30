@@ -9,10 +9,10 @@ Mũi tên chỉ chiều được dùng: tầng bên phải dựng từ tầng b�
 
 ## Cách đọc bảng
 
-- **Component:** tên, bấm để mở component trong Subframe.
+- **Component:** tên, bấm để mở component trong file design.
 - **ID:** id của component, dùng cho tool và code.
 - **Mô tả, Dùng khi:** tóm tắt từ design doc; chữ sau "→" là component nên dùng thay trong trường hợp đó.
-- **Dựng từ:** các component khác nằm trực tiếp trong code, kể cả nội dung mặc định của slot (phần này chỉ để xem trước, bị bỏ khi export).
+- **Dựng từ:** các component khác nằm trực tiếp trong code, kể cả nội dung mặc định của slot.
 - **Dùng trong:** chiều ngược lại của "Dựng từ", chỉ tính component, không tính page.
 
 ## Cập nhật
@@ -53,18 +53,17 @@ Hiện chưa có chỗ lệch nào.
 
 ## Giới hạn của bản đồ
 
-- Cột "Dựng từ" đọc từ code có metadata của editor, nên gồm cả nội dung mặc định của slot. Component nào được đọc từ code export thay vì code editor thì ghi tên vào đây, vì slot mặc định của nó có thể thiếu component con.
-- Cột "Dùng trong" không tính page. Muốn biết page nào dùng một component, hỏi agent: `get_component_info` trả về danh sách page đang dùng component đó.
+- Cột "Dùng trong" không tính page. Muốn biết page nào dùng một component, tra trong file design hoặc tìm import trong `apps/src`.
 
 ## Đồng bộ với code
 
-Component trên Subframe được Subframe CLI đồng bộ về repo, vào `apps/src/components/<Tên>/`. Mỗi component có ba file: `<Tên>.tsx` do Subframe sinh, không sửa tay; `index.tsx` là file bọc để thêm logic; `<Tên>.md` là design doc. Page không đồng bộ bằng CLI.
+Component trong design được đồng bộ về repo, vào `apps/src/components/<Tên>/`. Mỗi component có ba file: `<Tên>.tsx` là phần giao diện, bám đúng design; `index.tsx` là file bọc để thêm logic; `<Tên>.md` là design doc.
 
-Tên thư mục trong code là tên export của component: `_EL_` → `_El_`, `_MC_` → `_Mc_`, `_SF_` → `_Sf_`, `_TP_` → `_Tp_` (ví dụ `_TP_Home` → `_Tp_Home/`). Kiểm lại ở lần đồng bộ đầu tiên rồi sửa quy ước này nếu lệch.
+Tên thư mục trong code là tên component theo kiểu PascalCase của tiền tố: `_EL_` → `_El_`, `_MC_` → `_Mc_`, `_SF_` → `_Sf_`, `_TP_` → `_Tp_` (ví dụ `_TP_Home` → `_Tp_Home/`). Kiểm lại ở lần đồng bộ đầu tiên rồi sửa quy ước này nếu lệch.
 
-**Tình trạng ngày {{DATE_VN}}:** repo mới, `apps/` chỉ có khung thư mục. Chưa có component nào trong code. Chưa cài Subframe CLI, chưa có script đồng bộ và file cấu hình sync; thêm tên script và đường dẫn file cấu hình vào mục này khi tạo. Chưa có bản đồ page ↔ file code.
+**Tình trạng ngày {{DATE_VN}}:** repo mới, `apps/` chỉ có khung thư mục. Chưa có component nào trong code. Chưa chốt cách đồng bộ (tay hay bằng công cụ); ghi cách làm, tên script và file cấu hình (nếu có) vào mục này khi chốt. Chưa có bản đồ page ↔ file code.
 
-Trạng thái: **Đã đồng bộ** = có thư mục trong code, cùng phiên bản với Subframe · **Cần đồng bộ lại** = đã có thư mục, nhưng component đã được sửa trên Subframe sau lần đồng bộ cuối · **Chưa có** = chưa có trong code.
+Trạng thái: **Đã đồng bộ** = có thư mục trong code, cùng phiên bản với design · **Cần đồng bộ lại** = đã có thư mục, nhưng component đã được sửa trong design sau lần đồng bộ cuối · **Chưa có** = chưa có trong code.
 
 | Component | Thư mục hiện tại | Thư mục sau khi đồng bộ | Trạng thái |
 |---|---|---|---|

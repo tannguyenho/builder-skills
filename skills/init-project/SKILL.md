@@ -1,17 +1,17 @@
 ---
-name: init-subframe-project
+name: init-project
 description: >-
-  Dựng khung repo cho một dự án mới design trên Subframe: cấu trúc folder
-  context/ design/ apps/ docs/ planning/ scripts/ source/ kèm CLAUDE.md từng
-  folder, rule design (bốn tầng component _EL_/_MC_/_SF_/_TP_, design token,
-  Snowflake, Template, đồng bộ code từ Subframe), khung apps/ theo stack, rồi
-  cấu hình agent bằng setup-agent.
+  Dựng khung repo cho một dự án mới: cấu trúc folder context/ design/ apps/
+  docs/ planning/ scripts/ source/ kèm CLAUDE.md từng folder, rule design
+  (bốn tầng component _EL_/_MC_/_SF_/_TP_, design token, Snowflake, Template,
+  đồng bộ component từ design về code), khung apps/ theo stack, rồi cấu hình
+  agent bằng setup-agent.
 disable-model-invocation: true
 ---
 
-# Init Subframe project
+# Init project
 
-Dựng khung repo cho một dự án mới mà design nằm trên Subframe: cấu trúc folder, `CLAUDE.md` của từng folder, bộ rule design, khung `apps/`, rồi cấu hình issue tracker và tài liệu domain bằng `setup-agent`.
+Dựng khung repo cho một dự án mới: cấu trúc folder, `CLAUDE.md` của từng folder, bộ rule design, khung `apps/`, rồi cấu hình issue tracker và tài liệu domain bằng `setup-agent`.
 
 Template là bộ rule đã chốt, nằm ở `template/` trong thư mục của skill này; `scripts/scaffold.py` chép nó vào repo. Nội dung rule đi nguyên văn từ template: muốn đổi rule cho mọi dự án sau thì sửa template trong repo builder-skills, không sửa tay sau khi dựng.
 
@@ -39,15 +39,15 @@ Hỏi trong một lượt, mỗi mục kèm phương án khuyến nghị:
 - **Stack của `apps/`**:
   - `tauri-react`: app desktop Tauri + React + TypeScript (frontend `src/`, Rust `src-tauri/`, gọi Rust chỉ qua `src/ipc/`)
   - `web-react`: web app React + TypeScript + Vite (gọi server chỉ qua `src/api/`)
-  - `undecided`: chưa chốt; chỉ tạo `src/components/` cho Subframe, `ARCHITECTURE.md` hướng dẫn ghi ADR khi chốt. Khuyến nghị khi user chưa chắc.
-- **Tên project Subframe**: được ghi vào `design/CLAUDE.md` (rule đồng bộ doc **Agent Rule**). Chưa có thì bỏ trống.
+  - `undecided`: chưa chốt; chỉ tạo `src/components/`, `ARCHITECTURE.md` hướng dẫn ghi ADR khi chốt. Khuyến nghị khi user chưa chắc.
+- **Tên project/file design**: được ghi vào `design/CLAUDE.md` (mục Rule trong repo là bản chính). Chưa có thì bỏ trống.
 
 Dry-run có file "Bỏ qua vì đã có" thì nói luôn trong lượt hỏi này: file đó được giữ nguyên, script không ghi đè.
 
 ### 3. Dựng khung
 
 ```bash
-python <thư mục skill>/scripts/scaffold.py --target <đích> --app-name "<tên>" --summary "<mô tả>" --stack <stack> [--subframe-project "<tên project>"]
+python <thư mục skill>/scripts/scaffold.py --target <đích> --app-name "<tên>" --summary "<mô tả>" --stack <stack> [--design-project "<tên project>"]
 ```
 
 Script in danh sách file đã tạo và file bỏ qua.
@@ -86,5 +86,5 @@ Báo user gọn trong vài dòng:
 - Việc tiếp theo:
   - Điền `context/CONTEXT.md` và `context/GLOSSARY.md` (gợi ý `/builder-skills:grill-with-docs`).
   - Chốt `design/VISUAL-DIRECTION.md`, rồi điền các mục _chưa chốt_ trong `design/.rules/DESIGN-GUIDELINE.md` (brand, chữ, icon, bo góc, giọng văn) và các ô `?` trong `design/DESIGN-TOKEN.md`.
-  - Trên Subframe: tạo project (nếu chưa có), tạo và ghim doc **Agent Rule**, chép rule từ `design/.rules/` lên.
+  - Trên công cụ design: tạo project (nếu chưa có); muốn đội design đọc rule ngay trong đó thì chép rule từ `design/.rules/` lên.
 - Hỏi user có muốn commit khung vừa dựng không; chỉ commit khi user đồng ý.

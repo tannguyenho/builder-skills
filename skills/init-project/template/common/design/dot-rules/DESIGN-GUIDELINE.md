@@ -84,7 +84,7 @@ Mọi thứ bấm được có Hover, Press, và Disabled nếu tắt được. 
 
 ### Focus
 
-- **Click chuột không hiện vòng focus.** Trong Subframe, Button, IconButton, Checkbox, Radio, Toggle, Tabs không vẽ trạng thái Focused.
+- **Click chuột không hiện vòng focus.** Button, IconButton, Checkbox, Radio, Toggle, Tabs không vẽ trạng thái Focused trong design.
 - **Bàn phím (trong code):** mọi control tới được bằng Tab. Vòng focus dùng focus-visible (không dùng focus): viền 2 px border-focus, cách control 2 px.
 - **Ô nhập luôn có focus**, cả khi click lẫn Tab: viền border-focus 1 px (trung tính, không brand).
 - **Ô nhập báo lỗi:** viền border-error.
@@ -107,7 +107,7 @@ Font: _chưa chốt_. Tối đa hai họ font, tối đa hai độ đậm (token
 
 ## Icon
 
-Bộ icon: _chưa chốt_. Chỉ dùng một bộ đã upload vào project Subframe; không dùng icon mặc định của Subframe song song, không trộn hai bộ.
+Bộ icon: _chưa chốt_. Chỉ dùng một bộ; không dùng icon mặc định của công cụ design song song, không trộn hai bộ.
 
 - **Màu:** monotone, cùng token object-* với chữ. Icon mang nghĩa (cảnh báo, lỗi) dùng object-primary hoặc màu ngữ nghĩa, không object-secondary.
 - **Icon không chữ** luôn có nhãn cho trình đọc màn hình và tooltip.
@@ -162,14 +162,14 @@ Ngôn ngữ giao diện: _chưa chốt_.
 
 ### Đối chiếu với component.gallery
 
-Tên trong thư viện component của {{APP_NAME}} khác tên chuẩn ở component.gallery thì ghi vào bảng. Đọc tài liệu ngoài thì tìm theo cột phải; dựng trong Subframe thì dùng tên cột trái.
+Tên trong thư viện component của {{APP_NAME}} khác tên chuẩn ở component.gallery thì ghi vào bảng. Đọc tài liệu ngoài thì tìm theo cột phải; dựng trong file design thì dùng tên cột trái.
 
 | {{APP_NAME}} | component.gallery |
 |---|---|
 
 ### Ngữ nghĩa khi chuyển sang code
 
-Subframe không giữ role, aria hay thẻ button cho component tự dựng. Design doc của từng component ghi phần cần làm trong code (mục RULES, "trong code"). Tối thiểu:
+Design không mang role, aria hay thẻ button sang code. Design doc của từng component ghi phần cần làm trong code (mục RULES, "trong code"). Tối thiểu:
 
 - Phần tử bấm được là `<button>`, liên kết là `<a>`.
 - Banner có role alert / status; Collapse có aria-expanded; Steps có aria-current.

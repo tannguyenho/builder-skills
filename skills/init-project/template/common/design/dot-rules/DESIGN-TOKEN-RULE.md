@@ -9,9 +9,9 @@ Kiến trúc và cách đặt tên token màu. Vai trò từng màu trong sản 
 | 3 · Semantic | Màu này làm việc gì: nền, chữ, viền, báo lỗi? | bg-brand-primary, object-primary, border-default, bg-error | Tầng 1 (trung tính, trạng thái) hoặc tầng 2 (brand) | Page và component |
 
 - Trỏ theo một chiều: 3 → 2 / 1. Không nhảy tầng: semantic không chứa mã hex, page và component không dùng thẳng primitive hay brand.
-- **Page và component đều dùng thẳng token tầng 3.** Không có token riêng cho từng component (không có tầng 4), cả trên Subframe lẫn trong code.
-- Đổi brand chỉ đổi tầng 2 (hoặc tạo một theme khác trong Subframe), không động tới tầng 3.
-- Folder trong Subframe: tầng 1 `primitive` · tầng 2 `brand` · tầng 3 `bg`, `object`, `border`. Thêm folder tầng 3 mới (ví dụ cho một nhóm màu phân loại của domain) thì ghi vào đây trước.
+- **Page và component đều dùng thẳng token tầng 3.** Không có token riêng cho từng component (không có tầng 4), cả trong design lẫn trong code.
+- Đổi brand chỉ đổi tầng 2 (hoặc tạo một theme khác trong file design), không động tới tầng 3.
+- Folder token trong file design: tầng 1 `primitive` · tầng 2 `brand` · tầng 3 `bg`, `object`, `border`. Thêm folder tầng 3 mới (ví dụ cho một nhóm màu phân loại của domain) thì ghi vào đây trước.
 
 ## Đọc tên token: loại - vai trò _ mức độ _ trạng thái
 

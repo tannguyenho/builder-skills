@@ -41,13 +41,3 @@ Không đợi được nhắc.
 - **Đổi component con bên trong, đổi tên, chuyển folder hoặc xoá:** sửa `apps/docs/COMPONENT-MAP.md`: dòng của chính nó, cột "Dùng trong" của các component con liên quan, và mục Lệch cấu trúc nếu chỗ lệch vừa được sửa hoặc vừa sinh ra.
 
 Xong khi (cả tạo lẫn sửa): component có đúng một design doc và đúng một dòng trong `apps/docs/COMPONENT-MAP.md`; mọi prop, variant, subcomponent trong code đều có trong doc; mọi quy tắc trong doc còn đúng với component; cột "Dựng từ" khớp với code.
-
-## Giới hạn của Subframe khi vẽ trạng thái
-
-Subframe tự bỏ một số class trạng thái khi lưu mà không báo lỗi. Sau mỗi `edit_component`, đọc lại code trả về để chắc class vừa thêm còn đó. Class nào bị bỏ thì ghi màu đúng vào RULES của design doc component đó, kèm ghi chú "trong code", để lúc làm app vẫn có.
-
-Các trường hợp đã gặp:
-
-- **Trạng thái chọn bằng phím (**`data-[highlighted]`**) không ghép được với variant.** Ví dụ: item danger của một Menu khi chọn bằng phím vẫn ra nền xám trên canvas. Trong code dùng màu giống hover.
-- **Class trạng thái đặt trong nội dung mặc định của slot chỉ có ở bản xem trước.** Nội dung mặc định của slot bị bỏ khi export, nên page tự đặt nội dung riêng vào slot sẽ mất hover và nhấn. Ví dụ: trigger của một Collapse. Trạng thái cần có ở mọi page thì đặt lên element nằm ngoài slot.
-- **Class bật outline lúc nhấn bị bỏ.** Ví dụ: vòng quanh nút kéo của một RangeSlider không giữ được khi kéo chuột ra khỏi nút. Phải làm trong code.

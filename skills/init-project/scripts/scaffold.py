@@ -1,12 +1,12 @@
-"""Dựng khung repo cho một dự án design-on-Subframe từ template của skill init-subframe-project.
+"""Dựng khung repo cho một dự án mới từ template của skill init-project.
 
 Cách dùng:
     python scaffold.py --target <thư mục repo> --app-name "Tên app" \
         --summary "mô tả một câu" --stack tauri-react|web-react|undecided \
-        [--subframe-project "Tên project Subframe"] [--date YYYY-MM-DD] [--dry-run]
+        [--design-project "Tên project/file design"] [--date YYYY-MM-DD] [--dry-run]
 
 Chép template/common rồi template/stacks/<stack> vào thư mục đích, thay placeholder
-{{APP_NAME}} {{APP_SUMMARY}} {{STACK}} {{SUBFRAME_PROJECT}} {{DATE}} {{DATE_VN}}.
+{{APP_NAME}} {{APP_SUMMARY}} {{STACK}} {{DESIGN_PROJECT}} {{DATE}} {{DATE_VN}}.
 Quy ước tên trong template: đoạn đường dẫn bắt đầu bằng "dot-" thành "." (dot-claude → .claude),
 đuôi ".tmpl" bị bỏ (CLAUDE.md.tmpl → CLAUDE.md). Thư mục trong stacks/<stack>/dirs.txt được
 tạo kèm .gitkeep. File đã có ở đích thì giữ nguyên, không ghi đè; script in danh sách file bỏ qua.
@@ -23,7 +23,7 @@ TEMPLATE = Path(__file__).resolve().parent.parent / "template"
 STACKS = {
     "tauri-react": "app desktop viết bằng Tauri + React + TypeScript",
     "web-react": "web app viết bằng React + TypeScript, build bằng Vite",
-    "undecided": "stack chưa chốt, component Subframe là React + Tailwind",
+    "undecided": "stack chưa chốt",
 }
 
 PLACEHOLDER = re.compile(r"\{\{[A-Z_]+\}\}")
@@ -66,7 +66,7 @@ def main() -> None:
     ap.add_argument("--app-name", required=True)
     ap.add_argument("--summary", required=True, help="Mô tả một câu, không có dấu chấm cuối")
     ap.add_argument("--stack", required=True, choices=sorted(STACKS))
-    ap.add_argument("--subframe-project", default="(chưa có, điền khi tạo project)")
+    ap.add_argument("--design-project", default="(chưa có, điền khi tạo project)")
     ap.add_argument("--date", default=dt.date.today().isoformat())
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -79,7 +79,7 @@ def main() -> None:
         "APP_NAME": args.app_name.strip(),
         "APP_SUMMARY": args.summary.strip().rstrip("."),
         "STACK": STACKS[args.stack],
-        "SUBFRAME_PROJECT": args.subframe_project.strip(),
+        "DESIGN_PROJECT": args.design_project.strip(),
         "DATE": date.isoformat(),
         "DATE_VN": date.strftime("%d/%m/%Y"),
     }

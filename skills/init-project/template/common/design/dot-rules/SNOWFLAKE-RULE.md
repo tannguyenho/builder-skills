@@ -9,7 +9,7 @@
 
 - `_MC_` chứa mọi state và prop; `_SF_` chỉ chứa các trường hợp đã chốt. Cấu hình (mọi prop enum / boolean của `_MC_` / `_EL_` bên trong: state, màu, loại badge, bật / tắt…) chốt theo **một** enum của `_SF_`; page chỉ chọn giá trị enum đó.
 - Thiếu trường hợp thì thêm giá trị enum, không mở thêm prop enum / boolean. Nếu `_MC_` chưa vẽ được trường hợp đó thì thêm prop / giá trị vào `_MC_` trước.
-- Lý do chỉ một enum: trong Subframe, một instance con chỉ nghe được một prop enum của component cha. Hai enum cùng điều khiển một instance con thì enum đứng trước trong interface xoá cấu hình của enum kia.
+- Lý do chỉ một enum: page chỉ cần chọn một giá trị là ra đúng trường hợp, và không có tổ hợp enum nào chưa được vẽ.
 - Giá trị enum viết kebab-case, mô tả trường hợp (`empty`, `completed-overdue`), không mô tả nội dung mẫu.
 - Nội dung chữ (tiêu đề, số liệu, giờ, nhãn…) được mở thành prop chữ của `_SF_` và nối thẳng xuống prop chữ của `_MC_`, để page sửa nội dung.
 

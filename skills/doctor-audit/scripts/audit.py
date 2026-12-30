@@ -87,6 +87,12 @@ def skill_dirs(names: list[str] | None) -> list[Path]:
 
 # ---------------------------------------------------------------- check
 
+def in_template(f: Path, skill_dir: Path) -> bool:
+    """File nằm trong template/ của skill: là khung sẽ được chép ra dự án khác, nên link
+    trỏ tới đường dẫn của dự án đó và không file nào cần được nhắc tới trong skill."""
+    return "template" in f.relative_to(skill_dir).parts[:-1]
+
+
 def check(names: list[str] | None) -> int:
     issues: dict[str, list[tuple[str, str]]] = defaultdict(list)
     all_names = {p.name for p in SKILLS.iterdir() if p.is_dir()}
@@ -107,7 +113,7 @@ def check(names: list[str] | None) -> int:
                 if callee != d.name:
                     callers[callee].add(d.name)
         for f in d.rglob("*"):
-            if f.is_file():
+            if f.is_file() and not in_template(f, d):
                 hashes[hashlib.sha1(f.read_bytes()).hexdigest()].append(str(f.relative_to(SKILLS)))
 
     for d in targets:
@@ -148,7 +154,7 @@ def check(names: list[str] | None) -> int:
                     continue
                 p = (f.parent / target).resolve()
                 referenced.add(p)
-                if not p.exists():
+                if not p.exists() and not in_template(f, d):
                     add("❌", f"{f.relative_to(d)}: link hỏng → {target}")
             for target in PATH_MENTION.findall(t):
                 for base in (d, f.parent):
@@ -170,7 +176,7 @@ def check(names: list[str] | None) -> int:
                     break
         for f in d.rglob("*"):
             if f.is_file() and f.name != "SKILL.md" and f.suffix in (".md", ".sh", ".py", ".html", ".json") \
-                    and f.resolve() not in referenced and f.parent.name != "scripts":
+                    and f.resolve() not in referenced and f.parent.name != "scripts" and not in_template(f, d):
                 # file trong references/ mà không ai nhắc tới thì agent không bao giờ đọc
                 if f.name not in text and not any(f.name in g.read_text(encoding="utf-8") for g in d.rglob("*.md") if g != f):
                     add("⚠️", f"{f.relative_to(d)}: không được nhắc tới ở đâu — agent sẽ không đọc")

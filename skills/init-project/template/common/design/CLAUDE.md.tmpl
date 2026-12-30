@@ -1,6 +1,6 @@
 # design/
 
-Định hướng hình ảnh, design token và rule dựng component, page của {{APP_NAME}}. Design dựng trên Subframe.
+Định hướng hình ảnh, design token và rule dựng component, page của {{APP_NAME}}.
 
 | File | Chứa gì | Đọc khi |
 |---|---|---|
@@ -11,7 +11,7 @@
 | `.rules/MAIN-COMPONENT-RULE.md` | Bốn tầng component, bên trong component, đặt tên, việc đi kèm | Tạo, sửa, đổi tên, chuyển folder, xoá, review một component |
 | `.rules/SNOWFLAKE-RULE.md` | Rule riêng của `_SF_`: một enum chốt cấu hình, thêm / bỏ trường hợp | Tạo hoặc sửa một `_SF_` |
 | `.rules/TEMPLATE-RULE.md` | Dựng page từ một template `_TP_` và các `_SF_`; sắp page trên canvas | Dựng, sửa, review một page |
-| `.rules/CONNECT-CODE-RULE.md` | Đồng bộ component từ Subframe về code, giữ bảng trạng thái đồng bộ | Chạy đồng bộ; tạo, đổi tên, xoá component |
+| `.rules/CONNECT-CODE-RULE.md` | Đồng bộ component từ design về code, giữ bảng trạng thái đồng bộ | Chạy đồng bộ; tạo, đổi tên, xoá component |
 
 ## Tầng component
 
@@ -27,8 +27,8 @@ Thêm, sửa token theo quy trình ở `.rules/DESIGN-TOKEN-RULE.md`. Mỗi toke
 
 ## Rule trong repo là bản chính
 
-Rule ở `.rules/` là bản chính. Tài liệu trên Subframe (project Subframe {{SUBFRAME_PROJECT}}, gồm doc **Agent Rule** được ghim) là bản đồng bộ theo repo.
+Rule ở `.rules/` là bản chính. Tài liệu rule trên công cụ design (project {{DESIGN_PROJECT}}), nếu có, là bản đồng bộ theo repo.
 
-- Thêm hoặc sửa một rule: sửa file trong `.rules/` trước, rồi cập nhật doc tương ứng trên Subframe trong cùng lượt.
-- Repo và Subframe nói khác nhau: làm theo repo, rồi sửa doc trên Subframe cho khớp.
-- Lượt làm việc không kết nối được Subframe: báo user những doc trên Subframe còn chờ đồng bộ.
+- Thêm hoặc sửa một rule: sửa file trong `.rules/` trước, rồi cập nhật tài liệu tương ứng trên công cụ design trong cùng lượt.
+- Repo và công cụ design nói khác nhau: làm theo repo, rồi sửa tài liệu trên công cụ design cho khớp.
+- Lượt làm việc không kết nối được công cụ design: báo user những tài liệu còn chờ đồng bộ.

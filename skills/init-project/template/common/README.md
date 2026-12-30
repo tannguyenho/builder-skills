@@ -26,7 +26,7 @@ Mỗi folder có một `CLAUDE.md` riêng, giới thiệu folder đó và hướ
 
 - Bàn về sản phẩm thì bắt đầu từ [`context/`](context/); thuật ngữ dùng đúng theo [`context/GLOSSARY.md`](context/GLOSSARY.md).
 - Định hướng hình ảnh chỉ được ghi vào [`design/VISUAL-DIRECTION.md`](design/VISUAL-DIRECTION.md) sau khi đã chốt; token ghi vào [`design/DESIGN-TOKEN.md`](design/DESIGN-TOKEN.md).
-- Component dựng trên Subframe, chia bốn tầng: `_EL_` Element → `_MC_` Main Component → `_SF_` Snowflake → `_TP_` Template. Rule ở [`design/.rules/`](design/.rules/).
+- Component chia bốn tầng: `_EL_` Element → `_MC_` Main Component → `_SF_` Snowflake → `_TP_` Template. Rule ở [`design/.rules/`](design/.rules/).
 - Quyết định khó đảo ngược ghi thành ADR: của cả dự án ở [`docs/adr/`](docs/adr/), của riêng code app ở [`apps/docs/adr/`](apps/docs/adr/).
 - Việc cần làm nằm trên issue tracker, cách thao tác ở [`docs/agents/issue-tracker.md`](docs/agents/issue-tracker.md).
 

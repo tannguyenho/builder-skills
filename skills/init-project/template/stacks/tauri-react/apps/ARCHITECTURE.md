@@ -12,7 +12,7 @@ apps/
 │   ├── main.tsx
 │   ├── App.tsx
 │   ├── features/               # Chia theo tính năng (settings/, editor/...)
-│   ├── components/             # UI dùng chung; component đồng bộ từ Subframe
+│   ├── components/             # UI dùng chung; component đồng bộ từ design
 │   ├── ipc/                    # Nơi DUY NHẤT gọi invoke()/listen() sang Rust
 │   ├── hooks/
 │   ├── stores/                 # State (Zustand, Redux...)
@@ -53,4 +53,4 @@ Workflow build đa nền tảng (thường dùng `tauri-action`) đặt ở `.gi
 - `commands/` chỉ nhận tham số, gọi `services/` và trả kết quả. Logic nghiệp vụ nằm trong `services/`, viết bằng Rust thuần để test được mà không cần Tauri.
 - Lỗi đi từ Rust sang frontend dùng kiểu lỗi chung trong `error.rs`.
 - Frontend chỉ gọi được command và plugin đã khai trong `capabilities/`.
-- Component sinh từ Subframe nằm trong `src/components/` theo `docs/COMPONENT-MAP.md`, mục Đồng bộ với code.
+- Component đồng bộ từ design nằm trong `src/components/` theo `docs/COMPONENT-MAP.md`, mục Đồng bộ với code.

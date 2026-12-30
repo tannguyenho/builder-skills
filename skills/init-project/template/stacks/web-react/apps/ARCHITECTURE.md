@@ -12,7 +12,7 @@ apps/
 │   ├── main.tsx
 │   ├── App.tsx
 │   ├── features/               # Chia theo tính năng (settings/, editor/...)
-│   ├── components/             # UI dùng chung; component đồng bộ từ Subframe
+│   ├── components/             # UI dùng chung; component đồng bộ từ design
 │   ├── api/                    # Nơi DUY NHẤT gọi ra server (fetch, client SDK)
 │   ├── hooks/
 │   ├── stores/                 # State (Zustand, Redux...)
@@ -36,4 +36,4 @@ Workflow CI / deploy đặt ở `.github/workflows/` tại gốc repo, vì GitHu
 
 - Gọi ra server chỉ qua `src/api/`. Feature, component, hook, store gọi hàm của `api/`, không gọi thẳng `fetch` hay client SDK.
 - Component trong `components/` không chứa logic nghiệp vụ; logic nằm trong `features/` và `stores/`.
-- Component sinh từ Subframe nằm trong `src/components/` theo `docs/COMPONENT-MAP.md`, mục Đồng bộ với code.
+- Component đồng bộ từ design nằm trong `src/components/` theo `docs/COMPONENT-MAP.md`, mục Đồng bộ với code.

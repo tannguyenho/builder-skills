@@ -1,6 +1,6 @@
 # Kiến trúc app
 
-Stack chưa chốt. Component sinh từ Subframe là React + TypeScript + Tailwind, nên stack được chọn cần chạy được React.
+Stack chưa chốt. Khi chốt, ghi ADR ở `docs/adr/` rồi cập nhật file này.
 
 Khi chốt stack: ghi một ADR ở `docs/adr/`, viết lại file này với cây thư mục đầy đủ và mục Ranh giới, rồi sửa dòng nền tảng trong `CLAUDE.md` gốc.
 
@@ -9,7 +9,7 @@ Khi chốt stack: ghi một ADR ở `docs/adr/`, viết lại file này với c�
 ```
 apps/
 ├── src/
-│   └── components/             # Component đồng bộ từ Subframe
+│   └── components/             # Component đồng bộ từ design
 ├── public/
 ├── docs/
 │   ├── adr/                    # Architecture Decision Records của app
@@ -21,4 +21,4 @@ apps/
 
 ## Ranh giới
 
-- Component sinh từ Subframe nằm trong `src/components/` theo `docs/COMPONENT-MAP.md`, mục Đồng bộ với code.
+- Component đồng bộ từ design nằm trong `src/components/` theo `docs/COMPONENT-MAP.md`, mục Đồng bộ với code.

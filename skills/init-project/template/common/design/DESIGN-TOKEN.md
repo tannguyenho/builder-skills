@@ -4,7 +4,7 @@ Toàn bộ design token của {{APP_NAME}}. Kiến trúc ba tầng, cách đặt
 
 Alias trỏ một chiều: semantic → brand hoặc primitive; brand → primitive hoặc mã hex; primitive → mã hex. Chế độ tối đổi ở tầng primitive; tầng semantic giữ nguyên alias.
 
-Ô ghi `?` là giá trị chưa chốt: đối chiếu với theme trên Subframe rồi điền, không đoán. Alias sẵn có theo quy ước bậc ở `.rules/DESIGN-GUIDELINE.md`; đổi alias thì đổi cả hai nơi.
+Ô ghi `?` là giá trị chưa chốt: đối chiếu với theme trong file design rồi điền, không đoán. Alias sẵn có theo quy ước bậc ở `.rules/DESIGN-GUIDELINE.md`; đổi alias thì đổi cả hai nơi.
 
 ## Màu
 
